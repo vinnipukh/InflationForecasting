@@ -1,0 +1,11 @@
+.env
+.venv
+.idea
+data/*
+__pycache__/
+reports/target_days/*.parquet
+archive/
+.agents/
+.claude/
+skills-lock.json
+reports/target_days/*.csv
