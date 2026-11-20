@@ -1,0 +1,26 @@
+{
+  "division": "09",
+  "folder": "09_Recreation",
+  "draws": 20,
+  "seed": 20261120,
+  "first_day": "2026-08-11",
+  "last_day": "2026-11-19",
+  "fill_from": "2026-03-01",
+  "days": 264,
+  "days_lt3_stores_observed": 226,
+  "days_lt3_stores_after_imputation": 0,
+  "days_aggregate_fill": 164,
+  "days_with_backcast": 264,
+  "audit_stores_daily": 29,
+  "audit_stores_in_index": 29,
+  "audit_stores_not_in_index": [],
+  "stores_in_index_not_in_audit": [
+    "Kitapyurdu",
+    "Kitapyurdu/Kitapyurdu"
+  ],
+  "mean_imputed_weight_share": 0.9153469628395471,
+  "mean_backcast_weight_share": 0.9089014594182372,
+  "confidence": "low",
+  "cum_change_pct_obs": 3.9484259999999978,
+  "cum_change_pct_imputed_mean": 13.971245437380276
+}

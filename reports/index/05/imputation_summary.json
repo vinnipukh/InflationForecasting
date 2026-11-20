@@ -1,0 +1,25 @@
+{
+  "division": "05",
+  "folder": "05_Furnishings",
+  "draws": 20,
+  "seed": 20261120,
+  "first_day": "2026-03-11",
+  "last_day": "2026-11-20",
+  "fill_from": "2026-03-01",
+  "days": 265,
+  "days_lt3_stores_observed": 73,
+  "days_lt3_stores_after_imputation": 0,
+  "days_aggregate_fill": 11,
+  "days_with_backcast": 228,
+  "audit_stores_daily": 30,
+  "audit_stores_in_index": 30,
+  "audit_stores_not_in_index": [],
+  "stores_in_index_not_in_audit": [
+    "ConstructionSuppliesMarkets/Nalburdayim"
+  ],
+  "mean_imputed_weight_share": 0.47374427758524806,
+  "mean_backcast_weight_share": 0.10037735849056603,
+  "confidence": "low",
+  "cum_change_pct_obs": 8.663134999999997,
+  "cum_change_pct_imputed_mean": 10.763204856179456
+}

@@ -1,0 +1,23 @@
+{
+  "division": "10",
+  "folder": "10_Education",
+  "draws": 20,
+  "seed": 20261120,
+  "first_day": "2026-10-17",
+  "last_day": "2026-11-20",
+  "fill_from": "2026-03-01",
+  "days": 265,
+  "days_lt3_stores_observed": 232,
+  "days_lt3_stores_after_imputation": 0,
+  "days_aggregate_fill": 231,
+  "days_with_backcast": 264,
+  "audit_stores_daily": 12,
+  "audit_stores_in_index": 12,
+  "audit_stores_not_in_index": [],
+  "stores_in_index_not_in_audit": [],
+  "mean_imputed_weight_share": 0.9147055460263007,
+  "mean_backcast_weight_share": 0.9098684962835907,
+  "confidence": "low",
+  "cum_change_pct_obs": 2.335965999999999,
+  "cum_change_pct_imputed_mean": 36.020575163025285
+}

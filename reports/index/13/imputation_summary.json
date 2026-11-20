@@ -1,0 +1,25 @@
+{
+  "division": "13",
+  "folder": "13_Personal_Care",
+  "draws": 20,
+  "seed": 20261120,
+  "first_day": "2026-04-21",
+  "last_day": "2026-11-20",
+  "fill_from": "2026-03-01",
+  "days": 265,
+  "days_lt3_stores_observed": 124,
+  "days_lt3_stores_after_imputation": 0,
+  "days_aggregate_fill": 52,
+  "days_with_backcast": 264,
+  "audit_stores_daily": 37,
+  "audit_stores_in_index": 37,
+  "audit_stores_not_in_index": [],
+  "stores_in_index_not_in_audit": [
+    "Cosmetics/Boyner"
+  ],
+  "mean_imputed_weight_share": 0.42978706621352897,
+  "mean_backcast_weight_share": 0.21848979914036804,
+  "confidence": "low",
+  "cum_change_pct_obs": -5.727975000000001,
+  "cum_change_pct_imputed_mean": 10.135694090878175
+}

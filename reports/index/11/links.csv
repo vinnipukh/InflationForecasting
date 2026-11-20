@@ -1,0 +1,501 @@
+store,kind,d0,d1,gap,n_matched,classified_share,method,pct_change
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-18,1,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-19,2,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-20,3,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-22,5,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-23,6,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-24,7,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-26,9,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-27,10,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-28,11,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-29,12,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-30,13,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-10-17,2026-10-31,14,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,anchor,2026-10-17,2026-11-01,15,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-02,1,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-03,2,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-04,3,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-05,4,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-06,5,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-07,6,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-08,7,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-09,8,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-10,9,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-11,10,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-12,11,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-13,12,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-14,13,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-15,14,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-16,15,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-17,16,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-18,17,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-19,18,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Ankara Üniversitesi,within,2026-11-01,2026-11-20,19,28,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-18,1,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-19,2,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-20,3,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-21,4,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-23,6,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-24,7,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-26,9,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-27,10,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-28,11,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-29,12,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-30,13,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-10-17,2026-10-31,14,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,anchor,2026-10-17,2026-11-01,15,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-02,1,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-03,2,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-04,3,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-05,4,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-06,5,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-07,6,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-08,7,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-09,8,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-10,9,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-11,10,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-12,11,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-13,12,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-14,13,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-15,14,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-16,15,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-17,16,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-18,17,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-19,18,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Bilkent Üniversitesi,within,2026-11-01,2026-11-20,19,15,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-18,1,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-19,2,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-20,3,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-21,4,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-23,6,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-24,7,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-26,9,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-27,10,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-28,11,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-29,12,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-30,13,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-10-17,2026-10-31,14,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,anchor,2026-10-17,2026-11-01,15,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-02,1,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-03,2,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-04,3,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-05,4,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-06,5,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-07,6,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-08,7,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-09,8,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-10,9,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-11,10,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-12,11,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-13,12,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-14,13,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-15,14,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-16,15,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-17,16,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-18,17,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-19,18,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/Özyeğin Üniversitesi,within,2026-11-01,2026-11-20,19,19,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-18,1,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-19,2,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-20,3,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-21,4,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-23,6,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-24,7,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-26,9,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-27,10,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-28,11,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-29,12,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-30,13,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-10-17,2026-10-31,14,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,anchor,2026-10-17,2026-11-01,15,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-02,1,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-03,2,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-04,3,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-05,4,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-06,5,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-07,6,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-08,7,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-09,8,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-10,9,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-11,10,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-12,11,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-13,12,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-14,13,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-15,14,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-16,15,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-17,16,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-18,17,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-19,18,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi,within,2026-11-01,2026-11-20,19,13,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-18,1,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-19,2,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-20,3,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-22,5,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-23,6,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-24,7,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-26,9,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-27,10,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-28,11,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-29,12,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-30,13,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-10-17,2026-10-31,14,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,anchor,2026-10-17,2026-11-01,15,23,1.0000,subclass,-1.1544
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-02,1,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-03,2,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-05,4,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-06,5,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-07,6,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-08,7,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-09,8,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-10,9,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-11,10,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-12,11,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-13,12,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-14,13,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-15,14,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-16,15,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-17,16,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-18,17,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-19,18,23,1.0000,subclass,0.0000
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi,within,2026-11-01,2026-11-20,19,23,1.0000,subclass,0.0000
+Restaurants/Anzelha,within,2026-11-11,2026-11-12,1,54,1.0000,subclass,0.0000
+Restaurants/Anzelha,within,2026-11-11,2026-11-13,2,54,1.0000,subclass,0.0000
+Restaurants/Anzelha,within,2026-11-11,2026-11-14,3,54,1.0000,subclass,0.0000
+Restaurants/Anzelha,within,2026-11-11,2026-11-15,4,54,1.0000,subclass,0.0000
+Restaurants/Anzelha,within,2026-11-11,2026-11-16,5,54,1.0000,subclass,0.0000
+Restaurants/Anzelha,within,2026-11-11,2026-11-17,6,50,1.0000,subclass,0.0000
+Restaurants/Anzelha,within,2026-11-11,2026-11-18,7,45,1.0000,subclass,0.0000
+Restaurants/Anzelha,within,2026-11-11,2026-11-19,8,44,1.0000,subclass,0.0000
+Restaurants/Anzelha,within,2026-11-11,2026-11-20,9,52,1.0000,subclass,0.0000
+Restaurants/Aşkana Mantı,within,2026-11-11,2026-11-12,1,25,1.0000,subclass,0.0000
+Restaurants/Aşkana Mantı,within,2026-11-11,2026-11-13,2,25,1.0000,subclass,0.0000
+Restaurants/Aşkana Mantı,within,2026-11-11,2026-11-14,3,25,1.0000,subclass,0.0000
+Restaurants/Aşkana Mantı,within,2026-11-11,2026-11-15,4,25,1.0000,subclass,0.0000
+Restaurants/Aşkana Mantı,within,2026-11-11,2026-11-16,5,25,1.0000,subclass,0.0000
+Restaurants/Aşkana Mantı,within,2026-11-11,2026-11-17,6,25,1.0000,subclass,0.0000
+Restaurants/Aşkana Mantı,within,2026-11-11,2026-11-18,7,25,1.0000,subclass,0.0000
+Restaurants/Aşkana Mantı,within,2026-11-11,2026-11-19,8,25,1.0000,subclass,0.0000
+Restaurants/Aşkana Mantı,within,2026-11-11,2026-11-20,9,25,1.0000,subclass,0.0000
+Restaurants/Burger King,within,2026-10-28,2026-10-29,1,82,1.0000,subclass,0.0000
+Restaurants/Burger King,within,2026-10-28,2026-10-30,2,85,1.0000,subclass,0.0000
+Restaurants/Burger King,within,2026-10-28,2026-10-31,3,85,1.0000,subclass,0.0000
+Restaurants/Burger King,anchor,2026-10-28,2026-11-01,4,85,1.0000,subclass,0.0000
+Restaurants/Burger King,within,2026-11-01,2026-11-02,1,90,1.0000,subclass,0.0000
+Restaurants/Burger King,within,2026-11-01,2026-11-03,2,90,1.0000,subclass,0.0000
+Restaurants/Burger King,within,2026-11-01,2026-11-04,3,90,1.0000,subclass,0.0000
+Restaurants/Burger King,within,2026-11-01,2026-11-05,4,90,1.0000,subclass,0.0000
+Restaurants/Burger King,within,2026-11-01,2026-11-06,5,90,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-07,6,90,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-08,7,90,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-09,8,90,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-10,9,90,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-11,10,90,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-12,11,90,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-13,12,88,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-14,13,90,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-15,14,88,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-16,15,88,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-17,16,88,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-18,17,89,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-19,18,89,1.0000,subclass,0.1174
+Restaurants/Burger King,within,2026-11-01,2026-11-20,19,89,1.0000,subclass,0.1174
+Restaurants/Domino's,within,2026-10-28,2026-10-29,1,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-10-28,2026-10-30,2,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-10-28,2026-10-31,3,71,1.0000,subclass,0.0000
+Restaurants/Domino's,anchor,2026-10-28,2026-11-01,4,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-02,1,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-03,2,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-04,3,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-05,4,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-06,5,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-07,6,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-08,7,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-09,8,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-10,9,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-11,10,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-12,11,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-13,12,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-14,13,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-15,14,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-16,15,71,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-17,16,70,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-18,17,70,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-19,18,70,1.0000,subclass,0.0000
+Restaurants/Domino's,within,2026-11-01,2026-11-20,19,70,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-10-28,2026-10-29,1,55,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-10-28,2026-10-30,2,54,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-10-28,2026-10-31,3,54,1.0000,subclass,0.0000
+Restaurants/Komagene,anchor,2026-10-28,2026-11-01,4,54,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-02,1,54,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-03,2,54,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-04,3,54,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-05,4,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-06,5,54,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-07,6,54,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-08,7,54,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-09,8,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-10,9,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-11,10,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-12,11,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-13,12,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-14,13,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-15,14,45,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-16,15,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-17,16,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-18,17,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-19,18,53,1.0000,subclass,0.0000
+Restaurants/Komagene,within,2026-11-01,2026-11-20,19,53,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-10-28,2026-10-29,1,18,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-10-28,2026-10-30,2,17,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-10-28,2026-10-31,3,19,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,anchor,2026-10-28,2026-11-01,4,19,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-02,1,20,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-03,2,20,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-04,3,19,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-05,4,20,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-06,5,20,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-07,6,20,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-08,7,20,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-09,8,20,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-10,9,20,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-11,10,18,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-12,11,18,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-13,12,18,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-14,13,18,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-15,14,18,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-16,15,18,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-17,16,18,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-18,17,20,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-19,18,20,1.0000,subclass,0.0000
+Restaurants/Köfteci Yusuf,within,2026-11-01,2026-11-20,19,20,1.0000,subclass,0.0000
+Restaurants/Little Caesars,within,2026-10-28,2026-10-29,1,71,1.0000,subclass,0.0000
+Restaurants/Little Caesars,within,2026-10-28,2026-10-30,2,71,1.0000,subclass,0.0000
+Restaurants/Little Caesars,within,2026-10-28,2026-10-31,3,71,1.0000,subclass,0.0000
+Restaurants/Little Caesars,anchor,2026-10-28,2026-11-01,4,71,1.0000,subclass,0.0000
+Restaurants/McDonald's,within,2026-10-28,2026-10-29,1,72,1.0000,subclass,0.0000
+Restaurants/McDonald's,within,2026-10-28,2026-10-30,2,71,1.0000,subclass,0.0000
+Restaurants/McDonald's,within,2026-10-28,2026-10-31,3,72,1.0000,subclass,0.0000
+Restaurants/McDonald's,anchor,2026-10-28,2026-11-01,4,72,1.0000,subclass,0.0000
+Restaurants/McDonald's,within,2026-11-01,2026-11-03,2,72,1.0000,subclass,0.0000
+Restaurants/McDonald's,within,2026-11-01,2026-11-05,4,72,1.0000,subclass,0.0000
+Restaurants/McDonald's,within,2026-11-01,2026-11-06,5,72,1.0000,subclass,0.0000
+Restaurants/McDonald's,within,2026-11-01,2026-11-07,6,72,1.0000,subclass,0.0000
+Restaurants/McDonald's,within,2026-11-01,2026-11-08,7,72,1.0000,subclass,0.0000
+Restaurants/McDonald's,within,2026-11-01,2026-11-09,8,72,1.0000,subclass,0.0000
+Restaurants/McDonald's,within,2026-11-01,2026-11-10,9,72,1.0000,subclass,0.0373
+Restaurants/McDonald's,within,2026-11-01,2026-11-11,10,72,1.0000,subclass,0.0373
+Restaurants/McDonald's,within,2026-11-01,2026-11-12,11,72,1.0000,subclass,0.0373
+Restaurants/McDonald's,within,2026-11-01,2026-11-13,12,72,1.0000,subclass,0.0373
+Restaurants/McDonald's,within,2026-11-01,2026-11-14,13,72,1.0000,subclass,0.0373
+Restaurants/McDonald's,within,2026-11-01,2026-11-15,14,72,1.0000,subclass,0.0373
+Restaurants/McDonald's,within,2026-11-01,2026-11-16,15,72,1.0000,subclass,0.0373
+Restaurants/McDonald's,within,2026-11-01,2026-11-17,16,72,1.0000,subclass,0.0373
+Restaurants/McDonald's,within,2026-11-01,2026-11-18,17,72,1.0000,subclass,0.0373
+Restaurants/McDonald's,within,2026-11-01,2026-11-19,18,72,1.0000,subclass,0.0373
+Restaurants/McDonald's,within,2026-11-01,2026-11-20,19,72,1.0000,subclass,0.0373
+Restaurants/Oses Çiğ Köfte,within,2026-10-28,2026-10-29,1,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-10-28,2026-10-30,2,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-10-28,2026-10-31,3,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,anchor,2026-10-28,2026-11-01,4,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-03,2,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-05,4,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-06,5,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-07,6,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-08,7,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-09,8,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-10,9,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-11,10,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-12,11,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-13,12,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-14,13,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-15,14,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-16,15,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-17,16,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-18,17,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-19,18,32,1.0000,subclass,0.0000
+Restaurants/Oses Çiğ Köfte,within,2026-11-01,2026-11-20,19,32,1.0000,subclass,0.0000
+Restaurants/Pizza Bulls,within,2026-11-11,2026-11-12,1,91,1.0000,subclass,0.0000
+Restaurants/Pizza Bulls,within,2026-11-11,2026-11-13,2,91,1.0000,subclass,0.0000
+Restaurants/Pizza Bulls,within,2026-11-11,2026-11-14,3,91,1.0000,subclass,0.0000
+Restaurants/Pizza Bulls,within,2026-11-11,2026-11-15,4,91,1.0000,subclass,0.0000
+Restaurants/Pizza Bulls,within,2026-11-11,2026-11-16,5,91,1.0000,subclass,0.0000
+Restaurants/Pizza Bulls,within,2026-11-11,2026-11-17,6,91,1.0000,subclass,0.0000
+Restaurants/Pizza Bulls,within,2026-11-11,2026-11-18,7,91,1.0000,subclass,0.0000
+Restaurants/Pizza Bulls,within,2026-11-11,2026-11-19,8,91,1.0000,subclass,0.0000
+Restaurants/Pizza Bulls,within,2026-11-11,2026-11-20,9,91,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-10-28,2026-10-29,1,42,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-10-28,2026-10-30,2,49,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-10-28,2026-10-31,3,36,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,anchor,2026-10-28,2026-11-01,4,43,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-03,2,42,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-05,4,43,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-06,5,38,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-07,6,36,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-08,7,34,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-09,8,37,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-10,9,40,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-11,10,42,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-12,11,37,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-13,12,37,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-14,13,35,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-15,14,36,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-16,15,35,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-17,16,41,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-18,17,38,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-19,18,35,1.0000,subclass,0.0000
+Restaurants/Simit Sarayı,within,2026-11-01,2026-11-20,19,41,1.0000,subclass,0.0000
+Restaurants/Starbucks,within,2026-10-28,2026-10-29,1,105,1.0000,subclass,0.0000
+Restaurants/Starbucks,within,2026-10-28,2026-10-30,2,101,1.0000,subclass,0.0000
+Restaurants/Starbucks,within,2026-10-28,2026-10-31,3,102,1.0000,subclass,0.0000
+Restaurants/Starbucks,anchor,2026-10-28,2026-11-01,4,94,1.0000,subclass,0.0000
+Restaurants/Starbucks,within,2026-11-01,2026-11-03,2,91,1.0000,subclass,0.0000
+Restaurants/Starbucks,within,2026-11-01,2026-11-05,4,92,1.0000,subclass,0.0000
+Restaurants/Starbucks,within,2026-11-01,2026-11-06,5,88,1.0000,subclass,0.2188
+Restaurants/Starbucks,within,2026-11-01,2026-11-07,6,91,1.0000,subclass,0.2116
+Restaurants/Starbucks,within,2026-11-01,2026-11-08,7,87,1.0000,subclass,0.2214
+Restaurants/Starbucks,within,2026-11-01,2026-11-09,8,87,1.0000,subclass,0.2214
+Restaurants/Starbucks,within,2026-11-01,2026-11-10,9,93,1.0000,subclass,0.2071
+Restaurants/Starbucks,within,2026-11-01,2026-11-11,10,86,1.0000,subclass,0.2239
+Restaurants/Starbucks,within,2026-11-01,2026-11-12,11,82,1.0000,subclass,0.2349
+Restaurants/Starbucks,within,2026-11-01,2026-11-13,12,82,1.0000,subclass,0.2349
+Restaurants/Starbucks,within,2026-11-01,2026-11-14,13,84,1.0000,subclass,0.2293
+Restaurants/Starbucks,within,2026-11-01,2026-11-15,14,88,1.0000,subclass,0.2188
+Restaurants/Starbucks,within,2026-11-01,2026-11-16,15,87,1.0000,subclass,0.2214
+Restaurants/Starbucks,within,2026-11-01,2026-11-17,16,81,1.0000,subclass,0.2378
+Restaurants/Starbucks,within,2026-11-01,2026-11-18,17,82,1.0000,subclass,0.2349
+Restaurants/Starbucks,within,2026-11-01,2026-11-19,18,85,1.0000,subclass,0.2266
+Restaurants/Starbucks,within,2026-11-01,2026-11-20,19,83,1.0000,subclass,0.2320
+Restaurants/Tavuk Dünyası,within,2026-10-28,2026-10-29,1,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-10-28,2026-10-30,2,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-10-28,2026-10-31,3,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,anchor,2026-10-28,2026-11-01,4,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-03,2,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-05,4,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-06,5,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-07,6,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-08,7,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-09,8,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-10,9,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-11,10,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-12,11,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-13,12,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-14,13,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-15,14,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-16,15,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-17,16,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-18,17,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-19,18,54,1.0000,subclass,0.0000
+Restaurants/Tavuk Dünyası,within,2026-11-01,2026-11-20,19,54,1.0000,subclass,0.0000
+Restaurants/Terra Pizza,within,2026-11-11,2026-11-12,1,88,1.0000,subclass,0.0000
+Restaurants/Terra Pizza,within,2026-11-11,2026-11-13,2,89,1.0000,subclass,0.0000
+Restaurants/Terra Pizza,within,2026-11-11,2026-11-14,3,89,1.0000,subclass,0.0000
+Restaurants/Terra Pizza,within,2026-11-11,2026-11-15,4,89,1.0000,subclass,0.0000
+Restaurants/Terra Pizza,within,2026-11-11,2026-11-16,5,88,1.0000,subclass,0.0000
+Restaurants/Terra Pizza,within,2026-11-11,2026-11-17,6,87,1.0000,subclass,8.6524
+Restaurants/Terra Pizza,within,2026-11-11,2026-11-18,7,86,1.0000,subclass,9.2421
+Restaurants/Terra Pizza,within,2026-11-11,2026-11-19,8,86,1.0000,subclass,9.2421
+Restaurants/Terra Pizza,within,2026-11-11,2026-11-20,9,86,1.0000,subclass,9.2520
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-12,1,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-13,2,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-14,3,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-15,4,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-16,5,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-17,6,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-18,7,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-19,8,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-20,9,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-21,10,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-22,11,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-23,12,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-24,13,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-25,14,12,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-26,15,12,0.0000,jevons_all,1.7080
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-27,16,12,0.0000,jevons_all,1.7080
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-28,17,12,0.0000,jevons_all,1.7080
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-29,18,12,0.0000,jevons_all,1.7080
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-30,19,12,0.0000,jevons_all,1.7080
+TravelTourism/HajjUmrah,within,2026-08-11,2026-08-31,20,12,0.0000,jevons_all,1.7080
+TravelTourism/HajjUmrah,anchor,2026-08-11,2026-09-01,21,12,0.0000,jevons_all,1.7080
+TravelTourism/HajjUmrah,within,2026-09-01,2026-09-02,1,15,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-09-01,2026-09-03,2,15,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-09-01,2026-09-04,3,15,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-09-01,2026-09-05,4,15,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-09-01,2026-09-06,5,15,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-09-01,2026-09-23,22,15,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-09-01,2026-09-24,23,15,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-09-01,2026-09-29,28,15,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-09-01,2026-09-30,29,15,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,anchor,2026-09-01,2026-10-01,30,15,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-10-01,2026-10-02,1,81,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-10-01,2026-10-03,2,81,0.0000,jevons_all,0.0000
+TravelTourism/HajjUmrah,within,2026-10-01,2026-10-04,3,81,0.0000,jevons_all,0.0000
+TravelTourism/HolidayPackages,anchor,2026-05-30,2026-08-11,73,28,0.0000,jevons_all,8.4585
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-12,1,104,0.0000,jevons_all,0.0129
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-13,2,87,0.0000,jevons_all,0.0000
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-14,3,76,0.0000,jevons_all,0.1868
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-15,4,71,0.0000,jevons_all,0.4522
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-16,5,73,0.0000,jevons_all,1.3912
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-17,6,75,0.0000,jevons_all,0.7108
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-18,7,87,0.0000,jevons_all,0.7576
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-19,8,77,0.0000,jevons_all,-0.0127
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-20,9,70,0.0000,jevons_all,0.1155
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-21,10,51,0.0000,jevons_all,1.6723
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-22,11,57,0.0000,jevons_all,0.9869
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-23,12,68,0.0000,jevons_all,1.8121
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-24,13,81,0.0000,jevons_all,1.0759
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-25,14,86,0.0000,jevons_all,0.8425
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-26,15,80,0.0000,jevons_all,5.9498
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-27,16,70,0.0000,jevons_all,6.2489
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-28,17,56,0.0000,jevons_all,3.9815
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-29,18,51,0.0000,jevons_all,5.3956
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-30,19,56,0.0000,jevons_all,8.6362
+TravelTourism/HolidayPackages,within,2026-08-11,2026-08-31,20,57,0.0000,jevons_all,7.5174
+TravelTourism/HolidayPackages,anchor,2026-08-11,2026-09-01,21,73,0.0000,jevons_all,6.8094
+TravelTourism/HolidayPackages,within,2026-09-01,2026-09-02,1,98,0.0102,jevons_all,0.0159
+TravelTourism/HolidayPackages,within,2026-09-01,2026-09-03,2,77,0.0000,jevons_all,-0.4144
+TravelTourism/HolidayPackages,within,2026-09-01,2026-09-04,3,75,0.0000,jevons_all,0.0001
+TravelTourism/HolidayPackages,within,2026-09-01,2026-09-05,4,65,0.0000,jevons_all,-0.0681
+TravelTourism/HolidayPackages,within,2026-09-01,2026-09-06,5,84,0.0000,jevons_all,-0.0577
+TravelTourism/HolidayPackages,within,2026-09-01,2026-09-23,22,74,0.0000,jevons_all,0.0006
+TravelTourism/HolidayPackages,within,2026-09-01,2026-09-24,23,68,0.0000,jevons_all,-1.0473
+TravelTourism/HolidayPackages,within,2026-09-01,2026-09-29,28,52,0.0000,jevons_all,-0.8230
+TravelTourism/HolidayPackages,within,2026-09-01,2026-09-30,29,45,0.0000,jevons_all,-1.8117
+TravelTourism/HolidayPackages,anchor,2026-09-01,2026-10-01,30,49,0.0000,jevons_all,-0.8583
+TravelTourism/HolidayPackages,within,2026-10-01,2026-10-02,1,62,0.0484,jevons_all,-0.1916
+TravelTourism/HolidayPackages,within,2026-10-01,2026-10-03,2,69,0.0435,jevons_all,-0.2931
+TravelTourism/HolidayPackages,within,2026-10-01,2026-10-04,3,60,0.0000,jevons_all,-0.8378
+TravelTourism/Hotels,anchor,2026-05-30,2026-08-11,73,154,0.0325,jevons_all,7.0607
+TravelTourism/Hotels,within,2026-08-11,2026-08-12,1,172,0.0465,jevons_all,-1.2136
+TravelTourism/Hotels,within,2026-08-11,2026-08-13,2,171,0.0468,jevons_all,-2.2268
+TravelTourism/Hotels,within,2026-08-11,2026-08-14,3,170,0.0471,jevons_all,-3.5476
+TravelTourism/Hotels,within,2026-08-11,2026-08-15,4,170,0.0471,jevons_all,-3.9015
+TravelTourism/Hotels,within,2026-08-11,2026-08-16,5,170,0.0471,jevons_all,-4.0954
+TravelTourism/Hotels,within,2026-08-11,2026-08-17,6,170,0.0471,jevons_all,-3.9879
+TravelTourism/Hotels,within,2026-08-11,2026-08-18,7,169,0.0473,jevons_all,-4.3554
+TravelTourism/Hotels,within,2026-08-11,2026-08-19,8,169,0.0473,jevons_all,-4.5074
+TravelTourism/Hotels,within,2026-08-11,2026-08-20,9,169,0.0414,jevons_all,-5.1274
+TravelTourism/Hotels,within,2026-08-11,2026-08-21,10,170,0.0471,jevons_all,-5.5960
+TravelTourism/Hotels,within,2026-08-11,2026-08-22,11,170,0.0471,jevons_all,-4.9543
+TravelTourism/Hotels,within,2026-08-11,2026-08-23,12,169,0.0473,jevons_all,-4.6907
+TravelTourism/Hotels,within,2026-08-11,2026-08-24,13,169,0.0473,jevons_all,-4.7785
+TravelTourism/Hotels,within,2026-08-11,2026-08-25,14,170,0.0471,jevons_all,-4.4279
+TravelTourism/Hotels,within,2026-08-11,2026-08-26,15,167,0.0479,jevons_all,-4.6718
+TravelTourism/Hotels,within,2026-08-11,2026-08-27,16,164,0.0488,jevons_all,-5.8996
+TravelTourism/Hotels,within,2026-08-11,2026-08-28,17,165,0.0485,jevons_all,-6.5149
+TravelTourism/Hotels,within,2026-08-11,2026-08-29,18,166,0.0482,jevons_all,-7.0789
+TravelTourism/Hotels,within,2026-08-11,2026-08-30,19,163,0.0491,jevons_all,-7.3756
+TravelTourism/Hotels,within,2026-08-11,2026-08-31,20,164,0.0488,jevons_all,-7.5929
+TravelTourism/Hotels,anchor,2026-08-11,2026-09-01,21,154,0.0519,jevons_all,-10.1262
+TravelTourism/Hotels,within,2026-09-01,2026-09-02,1,165,0.0485,jevons_all,-0.7787
+TravelTourism/Hotels,within,2026-09-01,2026-09-03,2,163,0.0429,jevons_all,-1.4304
+TravelTourism/Hotels,within,2026-09-01,2026-09-04,3,165,0.0485,jevons_all,-2.4980
+TravelTourism/Hotels,within,2026-09-01,2026-09-05,4,165,0.0485,jevons_all,-2.0457
+TravelTourism/Hotels,within,2026-09-01,2026-09-06,5,165,0.0485,jevons_all,-2.6800
+TravelTourism/Hotels,within,2026-09-01,2026-09-23,22,155,0.0516,jevons_all,-6.6866
+TravelTourism/Hotels,within,2026-09-01,2026-09-24,23,153,0.0458,jevons_all,-8.0171
+TravelTourism/Hotels,within,2026-09-01,2026-09-29,28,137,0.0511,jevons_all,-8.6223
+TravelTourism/Hotels,within,2026-09-01,2026-09-30,29,138,0.0507,jevons_all,-9.1802
+TravelTourism/Hotels,anchor,2026-09-01,2026-10-01,30,140,0.0500,jevons_all,-8.9771
+TravelTourism/Hotels,within,2026-10-01,2026-10-02,1,125,0.0560,jevons_all,-4.2831
+TravelTourism/Hotels,within,2026-10-01,2026-10-03,2,120,0.0583,jevons_all,-4.6699
+TravelTourism/Hotels,within,2026-10-01,2026-10-04,3,118,0.0593,jevons_all,-4.7587
