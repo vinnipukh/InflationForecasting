@@ -9,3 +9,5 @@ archive/
 .claude/
 skills-lock.json
 reports/target_days/*.csv
+reports/tuik_monthly/*.csv
+reports/statsmodels/**/*.csv
