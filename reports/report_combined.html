@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>Kategori 1 baseline: oturum özeti ve model metrikleri</title>
+<style>
+  body{font-family:system-ui,Segoe UI,Arial,sans-serif;max-width:980px;margin:32px auto;padding:0 20px;color:#1c1f24;line-height:1.55}
+  h1{font-size:26px;margin-bottom:4px} h2{margin-top:36px;border-bottom:2px solid #e3e6ea;padding-bottom:6px}
+  .sub{color:#5b6470;margin-top:0}
+  table{border-collapse:collapse;margin:12px 0;font-size:14px;width:100%}
+  th,td{border:1px solid #d8dce1;padding:6px 10px;text-align:right} th{background:#f2f4f7} td:first-child,th:first-child{text-align:left}
+  .box{background:#eef6ff;border-left:4px solid #2f7de1;padding:12px 16px;margin:16px 0}
+  .win{background:#edf8ee;border-left:4px solid #2e9e4f;padding:12px 16px;margin:16px 0}
+  .warn{background:#fff6e5;border-left:4px solid #e0971b;padding:12px 16px;margin:16px 0}
+  .good{color:#1b7f3b;font-weight:600} .bad{color:#b3261e}
+  code{background:#f2f4f7;padding:1px 5px;border-radius:3px}
+
+.m table{font-size:12.5px} .m th,.m td{padding:4px 7px}
+.m .warn{background:#fff6e5;border-left:4px solid #e0971b;padding:10px 16px;margin:14px 0}
+.toc{background:#f6f7f9;padding:10px 18px;border-radius:6px;margin:16px 0}
+body{max-width:1250px}
+</style></head><body>
+
+<h1 id='a'>Kategori 1 (Gıda): Fiyat Geçmişiyle Tahmin Baseline'ı</h1>
+<p class="sub">Oturum özeti – 3 Aralık 2026. Tüm sayılar <code>reports/</code> ve <code>data/processed/</code> altındaki çıktılardan; hiçbir şey commit edilmedi.</p>
+<div class='toc'><b>İçindekiler</b><br>Bölüm A: Oturum özeti (amaç, veri, sonuçlar, TÜİK karşılaştırması, forward fill) · Bölüm B: Tüm modellerin metrikleri, train/test/val bölmesi ve eğitim koşulları (<a href='#b'>B'ye git</a>)</div>
+
+
+<div class="win">
+<b>Ana çıkarım:</b> Eksik günleri <b>lineer regresyonla doldurmak</b> yerine <b>NaN bırakmak</b> her modelde belirgin biçimde daha iyi çıktı.
+Persistence hatası NaN'da %0.98, lineer dolguda %1.74; ARIMA %1.35 → %2.45. Bunun yanında hiçbir model
+persistence'ı geçemedi ve eksik-oranı eşiği (%90/80/75/70) sonucu neredeyse değiştirmedi.
+</div>
+
+<h2>A1. Amaç ve kurulum</h2>
+<ul>
+  <li><b>Hedef:</b> Kategori 1 (01_Food) için yalnızca fiyat geçmişini gören bir baseline. İmputasyon yok; TÜİK değerleri modele girdi değil, yalnızca değerlendirme hedefi.</li>
+  <li><b>Veri:</b> Tüm kategori-1 marketleri, ürünler ilk kez en geç 31 Ağustos 2026'da görülmüş olanlar, 1 Şubat – 15 Kasım (288 gün). Alt kategori kodu olmayan ürünler dışarıda; kod 0 → 01199.</li>
+  <li><b>Bölünme (genişleyen pencere, günlük 1 adım):</b> train1 Şub–Nis, test1 May–Haz, train2 Tem–Ağu, test2 Eyl–Eki, validasyon 1–15 Kasım.</li>
+  <li><b>Modeller:</b> persistence, ARIMA(1,1,1), SARIMA(1,1,1)(1,0,0,7), AutoARIMA (AIC ızgarası), VARIMA (3'lü ürün grupları), GARCH(1,1). SARIMAX baseline'dan çıkarıldı.</li>
+  <li><b>Senaryolar:</b> eksik oranı filtresi yok / ≤%90 / ≤%80 / ≤%75 / ≤%70; her biri için (a) NaN bırak, (b) ürün başına lineer regresyonla doldur (yalnızca train penceresindeki gerçek günlerden fit). Her alt kategoriden en fazla 300 ürün, toplam yaklaşık 4.4 bin ürün/senaryo.</li>
+  <li><b>Metrik:</b> log-fiyat tek adım tahmin hatasının mutlak ortalaması (%), yalnızca gerçek fiyatı olan günlerde, ortak günler üzerinde.</li>
+</ul>
+
+<h2>A2. Verideki sorunlar</h2>
+<ul>
+  <li>Eksiklik çoğunlukla <b>market genelindeki scrape boşluklarından</b> geliyor (tek tek ürünlerden değil).</li>
+  <li>Gürmar: product-id yalnızca 7 Mayıs'tan itibaren, 6 Mayıs – 17 Ağustos arasında scraper kesintisi (275 ürün tekrar ediyor), <code>_1kg</code> satırları atıldı.</li>
+  <li>Başka repodaki (InflationResearchStudy) alt kategori düzeltmeleri çekildi; kalan boşluklar çoğunlukla gıda dışı, bazı Gürmar gıda ürünleri hâlâ boş.</li>
+  <li>İlk koşuda bazı ürünlerde ARIMA/SARIMA patladı. Durağanlık/tersinirlik zorunlu kılındı ve tahmin son fiyattan çok saparsa persistence'a düşülüyor. Reddedilen fit sayısı: NaN varyantında 41–52 (VARIMA 42), lineerde 45–165.</li>
+</ul>
+
+<h2>A3. Sonuçlar: ürün düzeyinde tek adım tahmin</h2>
+<p>Ortak günlerde ortalama mutlak log hata (%). <i>persist_obs</i> = son gerçek gözlem.</p>
+
+<h3>NaN bırakılan varyant</h3>
+<table>
+<tr><th>Senaryo</th><th>Ürün</th><th>persistence</th><th>ARIMA</th><th>SARIMA</th><th>AutoARIMA</th></tr>
+<tr><td>Filtre yok</td><td>3 718</td><td class="good">0.978</td><td>1.353</td><td>1.409</td><td>1.325</td></tr>
+<tr><td>≤ %90</td><td>3 974</td><td class="good">0.990</td><td>1.363</td><td>1.421</td><td>1.331</td></tr>
+<tr><td>≤ %80</td><td>4 111</td><td class="good">0.980</td><td>1.349</td><td>1.407</td><td>1.319</td></tr>
+<tr><td>≤ %75</td><td>4 121</td><td class="good">0.975</td><td>1.340</td><td>1.398</td><td>1.312</td></tr>
+<tr><td>≤ %70</td><td>4 203</td><td class="good">0.972</td><td>1.337</td><td>1.394</td><td>1.309</td></tr>
+</table>
+
+<h3>Lineer regresyonla doldurulan varyant</h3>
+<table>
+<tr><th>Senaryo</th><th>persist_obs</th><th>persistence (dolu seriyle)</th><th>ARIMA</th><th>SARIMA</th><th>AutoARIMA</th></tr>
+<tr><td>Filtre yok</td><td>0.978</td><td class="bad">1.744</td><td class="bad">2.445</td><td class="bad">2.564</td><td class="bad">2.405</td></tr>
+<tr><td>≤ %90</td><td>0.990</td><td class="bad">1.761</td><td class="bad">2.453</td><td class="bad">2.574</td><td class="bad">2.424</td></tr>
+<tr><td>≤ %80</td><td>0.980</td><td class="bad">1.740</td><td class="bad">2.425</td><td class="bad">2.546</td><td class="bad">2.396</td></tr>
+<tr><td>≤ %75</td><td>0.975</td><td class="bad">1.729</td><td class="bad">2.413</td><td class="bad">2.535</td><td class="bad">2.385</td></tr>
+<tr><td>≤ %70</td><td>0.972</td><td class="bad">1.728</td><td class="bad">2.409</td><td class="bad">2.533</td><td class="bad">2.385</td></tr>
+</table>
+
+<div class="box">
+<b>Okuma:</b>
+<ul>
+  <li><b>NaN &gt; lineer dolgu</b>, her senaryo ve modelde. Lineer dolguda persistence bile %78 kötüleşiyor, ARIMA yaklaşık %80. Çünkü doldurulan gün sayısı çok ve çizgi, eğitim penceresinin sonrasına uzatıldığında gerçek fiyattan hızla uzaklaşan uydurma bir trend ekliyor; model uydurma değerlere uyum sağlıyor.</li>
+  <li><b>Hiçbir model persistence'ı geçmedi.</b> NaN varyantında ARIMA/SARIMA/AutoARIMA persistence'tan %34–44 daha kötü; pencere bazında test1: 0.598 vs 0.769 (en iyi), test2: 1.459 vs 1.859, val: 0.609 vs 1.013. Literatürle uyumlu (random walk'ı geçmek zor).</li>
+  <li><b>Eşiğin etkisi çok küçük:</b> persistence hatası 0.972–0.990 arasında. Eksik oranı yüksek ürünleri atmak sonucu neredeyse değiştirmiyor.</li>
+  <li><b>GARCH ve VARIMA:</b> GARCH fiyat tahmininde persistence'tan kötü (1.38 vs 1.05, ortak günler). VARIMA da kötü (1.34 vs 1.15). GARCH oynaklık (QLIKE) ölçümü bu veride kullanılamaz çıktı (varyans neredeyse sıfır, tabana takılıyor).</li>
+</ul>
+</div>
+
+<h2>A4. TÜİK ile karşılaştırma (daha anlamlı metrik)</h2>
+<p>Fikir: ürün fiyatlarından TÜİK yöntemiyle (aylık ortalama fiyat → Jevons → TÜİK ağırlık ağacı) alt kategori enflasyonu hesaplayıp TÜİK'in açıkladığı 5 haneli alt sınıf aylık değişimiyle kıyaslamak. 49 gıda alt sınıfı, Mart–Kasım 2026; resmî değerler TÜİK Veri Portalı'ndan alındı (<code>tuik_subclass_mom.csv</code>).
+Şimdilik ekibin repodaki hazır çıktıları (tüm ürünler) kullanıldı:</p>
+<table>
+<tr><th>Ölçü</th><th>Değer</th></tr>
+<tr><td>Sınıf-ay sayısı</td><td>384</td></tr>
+<tr><td>Ortalama mutlak fark (bizim − TÜİK)</td><td>4.14 puan (medyan 1.84)</td></tr>
+<tr><td>Ortalama işaretli fark (yanlılık)</td><td>≈ −0.35 puan</td></tr>
+<tr><td>Korelasyon / işaret uyumu</td><td>0.16 / %71</td></tr>
+<tr><td>Ağırlıklı ortalamada ort. mutlak fark</td><td>≈ 1.24 puan</td></tr>
+<tr><td>Karşılaştırma: "enflasyon sıfır" (fiyat persistence'ı)</td><td>4.73</td></tr>
+<tr><td>Karşılaştırma: "geçen ayki resmî değişim"</td><td>5.82</td></tr>
+<tr><td>Web endeksi (aynı sınıf-aylar)</td><td class="good">4.41</td></tr>
+</table>
+<ul>
+  <li>Temmuz–Ağustos'ta sınıfların yalnızca ~%42'sinde web değeri var (scraper kesintisi); bu aylarda hata en büyük (7–8 puan).</li>
+  <li>En büyük sapmalar taze meyve-sebze gibi çok dalgalı sınıflarda (TÜİK'te %50–70 oynayanlar).</li>
+  <li>Web endeksi persistence benchmark'larını ancak hafif geçiyor.</li>
+</ul>
+<div class="warn">
+<b>Dikkat:</b> Bu, ekibin web endeksinin TÜİK ile uyumudur, bir tahmin modelinin başarısı değil. Tek adımlı tahminler gerçek fiyatları neredeyse aynen izlediği için aylığa toplandığında yine web endeksini verir; modelin gerçek becerisini ölçmek için ay başından çok adımlı tahmin gerekir.
+</div>
+
+<h2>A5. Sırada ne var</h2>
+<ul>
+  <li><b>Forward fill (modelsiz, TÜİK yöntemli endeks):</b> <code>index_fill_vs_tuik.py</code> koşuldu (tüm gıda ürünleri, 7 haneli kodla). Ham (eksik günler yok sayılır) vs forward fill, TÜİK alt sınıf aylık değişimine karşı, Mart–Kasım:
+    <table>
+    <tr><th>Dolgu</th><th>Senaryo</th><th>Ürün</th><th>Sınıf-ay</th><th>Ort. mutlak fark</th><th>Medyan</th><th>Korelasyon</th></tr>
+    <tr><td>ham</td><td>filtre yok</td><td>121 019</td><td>393</td><td>4.23</td><td>1.97</td><td>0.17</td></tr>
+    <tr><td>ham</td><td>≤ %70</td><td>96 050</td><td>391</td><td>4.18</td><td>1.93</td><td>0.19</td></tr>
+    <tr><td>forward fill</td><td>filtre yok</td><td>121 019</td><td>441</td><td class="good">3.88</td><td>1.85</td><td>0.25</td></tr>
+    <tr><td>forward fill</td><td>≤ %70</td><td>96 050</td><td>441</td><td class="good">3.89</td><td>1.84</td><td>0.25</td></tr>
+    </table>
+    Forward fill bu metrikte hamdan biraz daha iyi (hata ≈ %8 düşük, korelasyon 0.17 → 0.25) ve daha çok sınıf-ayı kapsıyor (441 vs 393). Ürün düzeyindeki tek adım tahminde ise lineer dolgu kötüydü; forward fill'in ürün-düzeyi modellerle karşılaştırması yapılmadı. Sınıf-ay sayıları farklı olduğu için fark kısmen kapsam farkından olabilir. Eşik senaryoları bu metrikte de neredeyse fark yaratmıyor. Tüm senaryolar: <code>reports/tuik_method_scores.csv</code>. Mutlak hata hâlâ yüksek (≈3.9 puan), yani endeks TÜİK'ten ciddi uzak.</li>
+  <li>Aynı TÜİK karşılaştırmasını bizim senaryo setleriyle (eşikler) yapmak.</li>
+  <li>İsteğe bağlı: ay başından çok adımlı tahminle alt kategori enflasyonu değerlendirmesi.</li>
+  <li>Ağırlıklı/medyan hata gibi dalgalı sınıflara dayanıklı özetler.</li>
+</ul>
+
+<h2>A6. Dosyalar</h2>
+<ul>
+  <li><code>src/forecasting/load_food.py</code>, <code>scenarios.py</code>, <code>run_baseline.py</code>, <code>report_baseline.py</code>: veri, senaryolar, modeller, rapor</li>
+  <li><code>src/forecasting/tuik_official.py</code>, <code>compare_tuik.py</code>: resmî TÜİK alt sınıf değerleri ve karşılaştırma</li>
+  <li><code>src/forecasting/index_fill_vs_tuik.py</code>: ham vs forward-fill TÜİK-yöntemli endeks (henüz koşulmadı)</li>
+  <li><code>data/processed/food_baseline_errors.parquet</code>, <code>tuik_subclass_mom.csv</code></li>
+</ul>
+
+<h1 id="b" style="margin-top:56px">Bölüm B: Tüm modellerin metrikleri ve eğitim koşulları</h1>
+<div class="m">
+
+
+<h2>B1. Train / test / validasyon nasıl yapıldı</h2>
+<p>Seri 1 Şubat – 15 Kasım 2026 (gün 0–287). <b>Genişleyen pencere</b>: her pencerede model, başlangıçtan fit sonuna kadar olan tüm gerçek gözlemlerle <i>bir kez</i> eğitilir, sonra değerlendirme günlerinde parametre yeniden öğrenilmeden günlük tek adım tahmin yapılır. Her gün için tahmin, o güne kadarki gerçek değerlerle yapılır (rolling, 1 adım ileri).</p>
+<table><tr><th>Pencere</th><th>Eğitim (fit) günleri</th><th>Değerlendirme günleri</th></tr>
+<tr><td>test1</td><td>1 Şub – 30 Nis (gün ≤ 88)</td><td>1 May – 30 Haz (gün 89–149)</td></tr>
+<tr><td>test2</td><td>1 Şub – 31 Ağu (gün ≤ 211)</td><td>1 Eyl – 31 Eki (gün 212–272)</td></tr>
+<tr><td>val</td><td>1 Şub – 31 Eki (gün ≤ 272)</td><td>1–15 Kas (gün 273–287)</td></tr></table>
+<div class="box"><ul>
+<li>"Train 2 (Tem–Ağu)" ayrı bir parça değil: test2'nin eğitimi, test1 dönemini de (May–Haz) ve Tem–Ağu'yu içerir. Validasyon eğitimi de Eyl–Eki'yi içerir. Yani sıralı, zamanda geriye bakmayan bir bölme.</li>
+<li>Validasyon, hiperparametre seçmek için kullanılmadı; model sırası sabit (ARIMA(1,1,1), SARIMA(1,1,1)(1,0,0,7)), AutoARIMA düzenini yalnızca fit penceresinin AIC'sine göre seçer. Dolayısıyla val, üçüncü bir ileri test penceresi gibi davranıyor.</li>
+<li>Bir ürünün bir pencerede yer alması için fit penceresinde en az 10 gerçek gözlem ve değerlendirme penceresinde en az 1 gerçek fiyatı olmalı.</li>
+<li>Hata yalnızca gerçek fiyatı olan günlerde ölçülür. Eksik günler hedef değildir.</li>
+<li>Üç pencerenin sonuçları aşağıdaki tablolarda <b>birlikte havuzlanmış</b> (test1+test2+val).</li></ul></div>
+
+<h2>B2. Modeller ve eğitim koşulları</h2>
+<table><tr><th>Model</th><th>Tanım</th><th>Girdi</th><th>Koşul</th></tr>
+<tr><td>persist_obs</td><td>Tahmin = son gerçek gözlem</td><td>fiyat geçmişi</td><td>Eğitim yok. Referans.</td></tr>
+<tr><td>persistence</td><td>Tahmin = modelin gördüğü serinin son değeri</td><td>NaN varyantında persist_obs ile aynı; lineer dolguda doldurulmuş seri</td><td>Eğitim yok.</td></tr>
+<tr><td>arima</td><td>ARIMA(1,1,1), log fiyat, sabit yok</td><td>ürün başına log fiyat</td><td>Durağanlık ve tersinirlik zorunlu; durum-uzayı (SARIMAX) ile NaN günler atlanır; fit hatalı/kararsızsa persistence'a düşer.</td></tr>
+<tr><td>sarima</td><td>SARIMA(1,1,1)(1,0,0,7)</td><td>aynı</td><td>Aynı; haftalık mevsimsellik.</td></tr>
+<tr><td>autoarima</td><td>AIC ızgarası p∈{0,1,2}, q∈{0,1}, d=1</td><td>aynı</td><td>pmdarima yüklü değil, kendi ızgaram. Düzen yalnızca fit penceresinde seçilir.</td></tr>
+<tr><td>varima</td><td>VARMAX(1,0) log fiyatın birinci farkı üzerinde (= VARIMA(1,1,0))</td><td>aynı alt kategoriden 3'lü ürün grupları</td><td>En az 2 ürünlü gruplar; fit hatası olan grup düşürülür.</td></tr>
+<tr><td>garch</td><td>GARCH(1,1), sabit ortalama, log getiri %100</td><td>ürün başına getiri</td><td>Fiyat tahmini = son fiyat + ortalama getiri. Oynaklık kısmı (QLIKE) bu veride kullanılamadı.</td></tr>
+<tr><td colspan="4">SARIMAX baseline'dan çıkarıldı (dışsal değişken yok); eğitilmedi.</td></tr></table>
+<p><b>Ortak koşullar:</b> yalnızca fiyat geçmişi (tarih/TÜİK ağırlığı/ek özellik yok), imputasyon yok (NaN varyantı). <b>Lineer varyant:</b> eksik günler, ürünün fit penceresindeki gerçek günlerinden OLS çizgisiyle (fiyat ~ gün) doldurulur ve değerlendirme penceresine uzatılır (sınır: [0.5·min, 2·max]); gerçek günler gerçek kalır. Senaryolar: ürün başına eksik gün oranı filtresi yok / ≤%90 / ≤%80 / ≤%75 / ≤%70, her alt kategoriden en fazla 300 ürün (rastgele, seed 0); her senaryoda yaklaşık 4.4 bin ürün örneklendi. Tüm Kategori-1 marketleri, ilk görülme ≤ 31 Ağu 2026, alt kategori kodu olanlar.</p>
+
+<h2>B3. Metrikler</h2>
+<div class="warn"><b>Okuma notları</b><ul>
+<li>Tüm ölçüler <b>TL cinsinden fiyat seviyesinde</b>, günlerin havuzlanmasıyla hesaplandı. MSE ve RMSE pahalı ürünler tarafından domine edilir.</li>
+<li><b>R2_level</b> havuzlu fiyat seviyesinde 1 − SSE/SST. Ürünler arası fiyat farkı çok büyük olduğu için persistence bile yaklaşık 0.9+ çıkar; modelleri ayırmaz. <b>R2_change</b> tek adımlık değişim üzerinde: 0 = "değişmez" tahmini kadar iyi, negatif = ondan kötü. Neredeyse tüm modeller ≤ 0.</li>
+<li>garch ve varima satırları, ortak günlerin farklı alt kümesinde hesaplanır; aynı günlerde <code>persist_obs@garch</code> / <code>persist_obs@varima</code> referans olarak yanına konmuştur. Bu yüzden satırlar arasında doğrudan karşılaştırma için bu referansa bak.</li>
+<li>MAPE ve sMAPE yüzde; MSLE log1p fiyat farkının karesi.</li></ul></div>
+<h3>NaN bırakılan (dolgu yok) · Filtre yok</h3><table><tr><th>Model</th><th>n_days</th><th>n_products</th><th>R2_level</th><th>R2_change</th><th>MSE</th><th>RMSE</th><th>MAPE_pct</th><th>sMAPE_pct</th><th>MSLE</th></tr><tr><td>persist_obs</td><td>152,933</td><td>3,718</td><td>0.9151</td><td>-0.0000</td><td>14,155.49</td><td>118.98</td><td>1.27</td><td>0.92</td><td>0.0066</td></tr><tr><td>persistence</td><td>152,933</td><td>3,718</td><td>0.9151</td><td>-0.0000</td><td>14,155.49</td><td>118.98</td><td>1.27</td><td>0.92</td><td>0.0066</td></tr><tr><td>arima</td><td>152,933</td><td>3,718</td><td>0.9057</td><td>-0.1102</td><td>15,714.61</td><td>125.36</td><td>1.64</td><td>1.30</td><td>0.0071</td></tr><tr><td>sarima</td><td>152,933</td><td>3,718</td><td>0.9048</td><td>-0.1211</td><td>15,869.52</td><td>125.97</td><td>1.69</td><td>1.35</td><td>0.0073</td></tr><tr><td>autoarima</td><td>152,933</td><td>3,718</td><td>0.9131</td><td>-0.0233</td><td>14,484.76</td><td>120.35</td><td>1.62</td><td>1.27</td><td>0.0072</td></tr><tr><td>garch</td><td>70,592</td><td>1,936</td><td>0.9938</td><td>-0.0198</td><td>1,563.92</td><td>39.55</td><td>1.40</td><td>1.34</td><td>0.0059</td></tr><tr><td>persist_obs@garch</td><td>70,592</td><td>1,936</td><td>0.9939</td><td>-0.0000</td><td>1,533.54</td><td>39.16</td><td>1.06</td><td>1.01</td><td>0.0056</td></tr><tr><td>varima</td><td>25,006</td><td>953</td><td>0.9933</td><td>-0.2239</td><td>1,857.36</td><td>43.10</td><td>1.32</td><td>1.30</td><td>0.0064</td></tr><tr><td>persist_obs@varima</td><td>25,006</td><td>953</td><td>0.9945</td><td>-0.0000</td><td>1,517.56</td><td>38.96</td><td>1.13</td><td>1.11</td><td>0.0058</td></tr></table><h3>NaN bırakılan (dolgu yok) · Eksik ≤ %90</h3><table><tr><th>Model</th><th>n_days</th><th>n_products</th><th>R2_level</th><th>R2_change</th><th>MSE</th><th>RMSE</th><th>MAPE_pct</th><th>sMAPE_pct</th><th>MSLE</th></tr><tr><td>persist_obs</td><td>163,745</td><td>3,974</td><td>0.9182</td><td>-0.0000</td><td>13,275.32</td><td>115.22</td><td>1.79</td><td>0.92</td><td>0.0075</td></tr><tr><td>persistence</td><td>163,745</td><td>3,974</td><td>0.9182</td><td>-0.0000</td><td>13,275.32</td><td>115.22</td><td>1.79</td><td>0.92</td><td>0.0075</td></tr><tr><td>arima</td><td>163,745</td><td>3,974</td><td>0.9092</td><td>-0.1101</td><td>14,737.07</td><td>121.40</td><td>2.16</td><td>1.29</td><td>0.0080</td></tr><tr><td>sarima</td><td>163,745</td><td>3,974</td><td>0.9082</td><td>-0.1227</td><td>14,904.52</td><td>122.08</td><td>2.22</td><td>1.35</td><td>0.0081</td></tr><tr><td>autoarima</td><td>163,745</td><td>3,974</td><td>0.9163</td><td>-0.0235</td><td>13,587.19</td><td>116.56</td><td>2.13</td><td>1.26</td><td>0.0080</td></tr><tr><td>garch</td><td>76,127</td><td>2,075</td><td>0.9935</td><td>-0.0240</td><td>1,561.56</td><td>39.52</td><td>2.32</td><td>1.33</td><td>0.0077</td></tr><tr><td>persist_obs@garch</td><td>76,127</td><td>2,075</td><td>0.9937</td><td>-0.0000</td><td>1,525.02</td><td>39.05</td><td>2.22</td><td>1.00</td><td>0.0074</td></tr><tr><td>varima</td><td>26,802</td><td>1,019</td><td>0.9934</td><td>-0.2214</td><td>1,752.52</td><td>41.86</td><td>1.30</td><td>1.27</td><td>0.0062</td></tr><tr><td>persist_obs@varima</td><td>26,802</td><td>1,019</td><td>0.9946</td><td>-0.0000</td><td>1,434.90</td><td>37.88</td><td>1.11</td><td>1.09</td><td>0.0056</td></tr></table><h3>NaN bırakılan (dolgu yok) · Eksik ≤ %80</h3><table><tr><th>Model</th><th>n_days</th><th>n_products</th><th>R2_level</th><th>R2_change</th><th>MSE</th><th>RMSE</th><th>MAPE_pct</th><th>sMAPE_pct</th><th>MSLE</th></tr><tr><td>persist_obs</td><td>171,341</td><td>4,111</td><td>0.9203</td><td>-0.0000</td><td>12,674.41</td><td>112.58</td><td>1.74</td><td>0.91</td><td>0.0073</td></tr><tr><td>persistence</td><td>171,341</td><td>4,111</td><td>0.9203</td><td>-0.0000</td><td>12,674.41</td><td>112.58</td><td>1.74</td><td>0.91</td><td>0.0073</td></tr><tr><td>arima</td><td>171,341</td><td>4,111</td><td>0.9115</td><td>-0.1099</td><td>14,067.52</td><td>118.61</td><td>2.11</td><td>1.28</td><td>0.0078</td></tr><tr><td>sarima</td><td>171,341</td><td>4,111</td><td>0.9105</td><td>-0.1235</td><td>14,240.24</td><td>119.33</td><td>2.17</td><td>1.34</td><td>0.0079</td></tr><tr><td>autoarima</td><td>171,341</td><td>4,111</td><td>0.9184</td><td>-0.0237</td><td>12,974.76</td><td>113.91</td><td>2.09</td><td>1.25</td><td>0.0079</td></tr><tr><td>garch</td><td>79,572</td><td>2,166</td><td>0.9934</td><td>-0.0338</td><td>1,559.28</td><td>39.49</td><td>2.28</td><td>1.34</td><td>0.0075</td></tr><tr><td>persist_obs@garch</td><td>79,572</td><td>2,166</td><td>0.9936</td><td>-0.0000</td><td>1,508.31</td><td>38.84</td><td>2.18</td><td>1.00</td><td>0.0072</td></tr><tr><td>varima</td><td>27,961</td><td>1,045</td><td>0.9943</td><td>-0.0996</td><td>1,499.20</td><td>38.72</td><td>1.32</td><td>1.30</td><td>0.0062</td></tr><tr><td>persist_obs@varima</td><td>27,961</td><td>1,045</td><td>0.9948</td><td>-0.0001</td><td>1,363.56</td><td>36.93</td><td>1.12</td><td>1.10</td><td>0.0056</td></tr></table><h3>NaN bırakılan (dolgu yok) · Eksik ≤ %75</h3><table><tr><th>Model</th><th>n_days</th><th>n_products</th><th>R2_level</th><th>R2_change</th><th>MSE</th><th>RMSE</th><th>MAPE_pct</th><th>sMAPE_pct</th><th>MSLE</th></tr><tr><td>persist_obs</td><td>173,222</td><td>4,121</td><td>0.9205</td><td>-0.0000</td><td>12,537.52</td><td>111.97</td><td>1.73</td><td>0.91</td><td>0.0072</td></tr><tr><td>persistence</td><td>173,222</td><td>4,121</td><td>0.9205</td><td>-0.0000</td><td>12,537.52</td><td>111.97</td><td>1.73</td><td>0.91</td><td>0.0072</td></tr><tr><td>arima</td><td>173,222</td><td>4,121</td><td>0.9118</td><td>-0.1099</td><td>13,915.68</td><td>117.96</td><td>2.10</td><td>1.27</td><td>0.0078</td></tr><tr><td>sarima</td><td>173,222</td><td>4,121</td><td>0.9107</td><td>-0.1236</td><td>14,086.62</td><td>118.69</td><td>2.15</td><td>1.33</td><td>0.0079</td></tr><tr><td>autoarima</td><td>173,222</td><td>4,121</td><td>0.9186</td><td>-0.0237</td><td>12,834.90</td><td>113.29</td><td>2.07</td><td>1.24</td><td>0.0078</td></tr><tr><td>garch</td><td>80,610</td><td>2,183</td><td>0.9934</td><td>-0.0338</td><td>1,540.18</td><td>39.25</td><td>2.26</td><td>1.33</td><td>0.0075</td></tr><tr><td>persist_obs@garch</td><td>80,610</td><td>2,183</td><td>0.9936</td><td>-0.0000</td><td>1,489.84</td><td>38.60</td><td>2.15</td><td>1.00</td><td>0.0072</td></tr><tr><td>varima</td><td>28,412</td><td>1,059</td><td>0.9943</td><td>-0.1027</td><td>1,482.87</td><td>38.51</td><td>1.31</td><td>1.29</td><td>0.0061</td></tr><tr><td>persist_obs@varima</td><td>28,412</td><td>1,059</td><td>0.9948</td><td>-0.0001</td><td>1,344.87</td><td>36.67</td><td>1.12</td><td>1.09</td><td>0.0055</td></tr></table><h3>NaN bırakılan (dolgu yok) · Eksik ≤ %70</h3><table><tr><th>Model</th><th>n_days</th><th>n_products</th><th>R2_level</th><th>R2_change</th><th>MSE</th><th>RMSE</th><th>MAPE_pct</th><th>sMAPE_pct</th><th>MSLE</th></tr><tr><td>persist_obs</td><td>178,440</td><td>4,203</td><td>0.9217</td><td>-0.0000</td><td>12,184.41</td><td>110.38</td><td>1.71</td><td>0.91</td><td>0.0071</td></tr><tr><td>persistence</td><td>178,440</td><td>4,203</td><td>0.9217</td><td>-0.0000</td><td>12,184.41</td><td>110.38</td><td>1.71</td><td>0.91</td><td>0.0071</td></tr><tr><td>arima</td><td>178,440</td><td>4,203</td><td>0.9131</td><td>-0.1097</td><td>13,521.51</td><td>116.28</td><td>2.07</td><td>1.27</td><td>0.0077</td></tr><tr><td>sarima</td><td>178,440</td><td>4,203</td><td>0.9120</td><td>-0.1234</td><td>13,688.45</td><td>117.00</td><td>2.13</td><td>1.33</td><td>0.0078</td></tr><tr><td>autoarima</td><td>178,440</td><td>4,203</td><td>0.9198</td><td>-0.0237</td><td>12,473.18</td><td>111.68</td><td>2.05</td><td>1.24</td><td>0.0077</td></tr><tr><td>garch</td><td>83,409</td><td>2,233</td><td>0.9934</td><td>-0.0338</td><td>1,508.26</td><td>38.84</td><td>2.23</td><td>1.33</td><td>0.0073</td></tr><tr><td>persist_obs@garch</td><td>83,409</td><td>2,233</td><td>0.9936</td><td>-0.0000</td><td>1,458.94</td><td>38.20</td><td>2.12</td><td>1.00</td><td>0.0070</td></tr><tr><td>varima</td><td>29,633</td><td>1,092</td><td>0.9943</td><td>-0.1026</td><td>1,446.40</td><td>38.03</td><td>1.30</td><td>1.28</td><td>0.0060</td></tr><tr><td>persist_obs@varima</td><td>29,633</td><td>1,092</td><td>0.9948</td><td>-0.0001</td><td>1,311.93</td><td>36.22</td><td>1.10</td><td>1.08</td><td>0.0054</td></tr></table><h3>Lineer regresyonla doldurulan · Filtre yok</h3><table><tr><th>Model</th><th>n_days</th><th>n_products</th><th>R2_level</th><th>R2_change</th><th>MSE</th><th>RMSE</th><th>MAPE_pct</th><th>sMAPE_pct</th><th>MSLE</th></tr><tr><td>persist_obs (lr imputed)</td><td>152,933</td><td>3,718</td><td>0.9151</td><td>-0.0000</td><td>14,155.49</td><td>118.98</td><td>1.27</td><td>0.92</td><td>0.0066</td></tr><tr><td>persistence (lr imputed)</td><td>152,933</td><td>3,718</td><td>0.5711</td><td>-4.0521</td><td>71,514.36</td><td>267.42</td><td>4.24</td><td>1.63</td><td>0.0127</td></tr><tr><td>arima (lr imputed)</td><td>152,933</td><td>3,718</td><td>0.5706</td><td>-4.0576</td><td>71,592.31</td><td>267.57</td><td>4.96</td><td>2.32</td><td>0.0138</td></tr><tr><td>sarima (lr imputed)</td><td>152,933</td><td>3,718</td><td>0.5704</td><td>-4.0602</td><td>71,629.18</td><td>267.64</td><td>5.06</td><td>2.44</td><td>0.0140</td></tr><tr><td>autoarima (lr imputed)</td><td>152,933</td><td>3,718</td><td>0.5704</td><td>-4.0601</td><td>71,627.01</td><td>267.63</td><td>4.90</td><td>2.29</td><td>0.0135</td></tr><tr><td>garch (lr imputed)</td><td>136,316</td><td>3,582</td><td>0.5977</td><td>-5.0538</td><td>68,828.95</td><td>262.35</td><td>4.59</td><td>1.89</td><td>0.0135</td></tr><tr><td>persist_obs@garch (lr imputed)</td><td>136,316</td><td>3,582</td><td>0.9335</td><td>-0.0000</td><td>11,369.65</td><td>106.63</td><td>1.29</td><td>0.99</td><td>0.0070</td></tr><tr><td>varima (lr imputed)</td><td>62,555</td><td>2,346</td><td>0.9680</td><td>-6.3972</td><td>5,895.49</td><td>76.78</td><td>6.56</td><td>2.35</td><td>0.0112</td></tr><tr><td>persist_obs@varima (lr imputed)</td><td>62,555</td><td>2,346</td><td>0.9957</td><td>-0.0001</td><td>797.04</td><td>28.23</td><td>1.05</td><td>0.99</td><td>0.0043</td></tr></table><h3>Lineer regresyonla doldurulan · Eksik ≤ %90</h3><table><tr><th>Model</th><th>n_days</th><th>n_products</th><th>R2_level</th><th>R2_change</th><th>MSE</th><th>RMSE</th><th>MAPE_pct</th><th>sMAPE_pct</th><th>MSLE</th></tr><tr><td>persist_obs (lr imputed)</td><td>163,745</td><td>3,974</td><td>0.9182</td><td>-0.0000</td><td>13,275.32</td><td>115.22</td><td>1.79</td><td>0.92</td><td>0.0075</td></tr><tr><td>persistence (lr imputed)</td><td>163,745</td><td>3,974</td><td>0.5881</td><td>-4.0370</td><td>66,867.12</td><td>258.59</td><td>5.53</td><td>1.63</td><td>0.0137</td></tr><tr><td>arima (lr imputed)</td><td>163,745</td><td>3,974</td><td>0.5876</td><td>-4.0426</td><td>66,941.02</td><td>258.73</td><td>6.25</td><td>2.32</td><td>0.0148</td></tr><tr><td>sarima (lr imputed)</td><td>163,745</td><td>3,974</td><td>0.5874</td><td>-4.0455</td><td>66,980.54</td><td>258.81</td><td>6.35</td><td>2.44</td><td>0.0150</td></tr><tr><td>autoarima (lr imputed)</td><td>163,745</td><td>3,974</td><td>0.5871</td><td>-4.0485</td><td>67,019.33</td><td>258.88</td><td>6.19</td><td>2.29</td><td>0.0145</td></tr><tr><td>garch (lr imputed)</td><td>146,214</td><td>3,824</td><td>0.6126</td><td>-5.0273</td><td>64,253.36</td><td>253.48</td><td>6.05</td><td>1.89</td><td>0.0147</td></tr><tr><td>persist_obs@garch (lr imputed)</td><td>146,214</td><td>3,824</td><td>0.9357</td><td>-0.0000</td><td>10,660.48</td><td>103.25</td><td>1.88</td><td>0.99</td><td>0.0080</td></tr><tr><td>varima (lr imputed)</td><td>66,929</td><td>2,505</td><td>0.9687</td><td>-5.9361</td><td>5,600.80</td><td>74.84</td><td>9.86</td><td>2.34</td><td>0.0131</td></tr><tr><td>persist_obs@varima (lr imputed)</td><td>66,929</td><td>2,505</td><td>0.9955</td><td>-0.0001</td><td>807.55</td><td>28.42</td><td>2.38</td><td>0.99</td><td>0.0059</td></tr></table><h3>Lineer regresyonla doldurulan · Eksik ≤ %80</h3><table><tr><th>Model</th><th>n_days</th><th>n_products</th><th>R2_level</th><th>R2_change</th><th>MSE</th><th>RMSE</th><th>MAPE_pct</th><th>sMAPE_pct</th><th>MSLE</th></tr><tr><td>persist_obs (lr imputed)</td><td>171,341</td><td>4,111</td><td>0.9203</td><td>-0.0000</td><td>12,674.41</td><td>112.58</td><td>1.74</td><td>0.91</td><td>0.0073</td></tr><tr><td>persistence (lr imputed)</td><td>171,341</td><td>4,111</td><td>0.5990</td><td>-4.0311</td><td>63,766.10</td><td>252.52</td><td>5.34</td><td>1.61</td><td>0.0133</td></tr><tr><td>arima (lr imputed)</td><td>171,341</td><td>4,111</td><td>0.5988</td><td>-4.0339</td><td>63,801.73</td><td>252.59</td><td>6.05</td><td>2.29</td><td>0.0143</td></tr><tr><td>sarima (lr imputed)</td><td>171,341</td><td>4,111</td><td>0.5985</td><td>-4.0379</td><td>63,852.00</td><td>252.69</td><td>6.15</td><td>2.41</td><td>0.0146</td></tr><tr><td>autoarima (lr imputed)</td><td>171,341</td><td>4,111</td><td>0.5982</td><td>-4.0408</td><td>63,889.17</td><td>252.76</td><td>5.99</td><td>2.27</td><td>0.0141</td></tr><tr><td>garch (lr imputed)</td><td>153,068</td><td>3,953</td><td>0.6231</td><td>-5.0204</td><td>61,221.84</td><td>247.43</td><td>5.84</td><td>1.87</td><td>0.0143</td></tr><tr><td>persist_obs@garch (lr imputed)</td><td>153,068</td><td>3,953</td><td>0.9374</td><td>-0.0000</td><td>10,169.07</td><td>100.84</td><td>1.83</td><td>0.98</td><td>0.0078</td></tr><tr><td>varima (lr imputed)</td><td>70,333</td><td>2,611</td><td>0.9709</td><td>-5.6636</td><td>5,094.39</td><td>71.37</td><td>9.48</td><td>2.33</td><td>0.0127</td></tr><tr><td>persist_obs@varima (lr imputed)</td><td>70,333</td><td>2,611</td><td>0.9956</td><td>-0.0001</td><td>764.59</td><td>27.65</td><td>2.30</td><td>0.98</td><td>0.0058</td></tr></table><h3>Lineer regresyonla doldurulan · Eksik ≤ %75</h3><table><tr><th>Model</th><th>n_days</th><th>n_products</th><th>R2_level</th><th>R2_change</th><th>MSE</th><th>RMSE</th><th>MAPE_pct</th><th>sMAPE_pct</th><th>MSLE</th></tr><tr><td>persist_obs (lr imputed)</td><td>173,222</td><td>4,121</td><td>0.9205</td><td>-0.0000</td><td>12,537.52</td><td>111.97</td><td>1.73</td><td>0.91</td><td>0.0072</td></tr><tr><td>persistence (lr imputed)</td><td>173,222</td><td>4,121</td><td>0.6001</td><td>-4.0312</td><td>63,078.15</td><td>251.15</td><td>5.29</td><td>1.60</td><td>0.0132</td></tr><tr><td>arima (lr imputed)</td><td>173,222</td><td>4,121</td><td>0.5999</td><td>-4.0341</td><td>63,114.40</td><td>251.23</td><td>6.00</td><td>2.28</td><td>0.0142</td></tr><tr><td>sarima (lr imputed)</td><td>173,222</td><td>4,121</td><td>0.5995</td><td>-4.0382</td><td>63,165.74</td><td>251.33</td><td>6.10</td><td>2.40</td><td>0.0144</td></tr><tr><td>autoarima (lr imputed)</td><td>173,222</td><td>4,121</td><td>0.5993</td><td>-4.0410</td><td>63,200.79</td><td>251.40</td><td>5.94</td><td>2.26</td><td>0.0140</td></tr><tr><td>garch (lr imputed)</td><td>154,768</td><td>3,964</td><td>0.6244</td><td>-5.0204</td><td>60,554.62</td><td>246.08</td><td>5.79</td><td>1.86</td><td>0.0141</td></tr><tr><td>persist_obs@garch (lr imputed)</td><td>154,768</td><td>3,964</td><td>0.9376</td><td>-0.0000</td><td>10,058.33</td><td>100.29</td><td>1.82</td><td>0.98</td><td>0.0078</td></tr><tr><td>varima (lr imputed)</td><td>71,122</td><td>2,625</td><td>0.9709</td><td>-5.6749</td><td>5,034.96</td><td>70.96</td><td>9.37</td><td>2.30</td><td>0.0125</td></tr><tr><td>persist_obs@varima (lr imputed)</td><td>71,122</td><td>2,625</td><td>0.9956</td><td>-0.0001</td><td>754.39</td><td>27.47</td><td>2.28</td><td>0.97</td><td>0.0057</td></tr></table><h3>Lineer regresyonla doldurulan · Eksik ≤ %70</h3><table><tr><th>Model</th><th>n_days</th><th>n_products</th><th>R2_level</th><th>R2_change</th><th>MSE</th><th>RMSE</th><th>MAPE_pct</th><th>sMAPE_pct</th><th>MSLE</th></tr><tr><td>persist_obs (lr imputed)</td><td>178,440</td><td>4,203</td><td>0.9217</td><td>-0.0000</td><td>12,184.41</td><td>110.38</td><td>1.71</td><td>0.91</td><td>0.0071</td></tr><tr><td>persistence (lr imputed)</td><td>178,440</td><td>4,203</td><td>0.6063</td><td>-4.0275</td><td>61,256.98</td><td>247.50</td><td>5.36</td><td>1.60</td><td>0.0132</td></tr><tr><td>arima (lr imputed)</td><td>178,440</td><td>4,203</td><td>0.6061</td><td>-4.0305</td><td>61,293.70</td><td>247.58</td><td>6.06</td><td>2.28</td><td>0.0142</td></tr><tr><td>sarima (lr imputed)</td><td>178,440</td><td>4,203</td><td>0.6057</td><td>-4.0347</td><td>61,344.00</td><td>247.68</td><td>6.16</td><td>2.40</td><td>0.0144</td></tr><tr><td>autoarima (lr imputed)</td><td>178,440</td><td>4,203</td><td>0.6055</td><td>-4.0374</td><td>61,377.26</td><td>247.74</td><td>6.01</td><td>2.26</td><td>0.0140</td></tr><tr><td>garch (lr imputed)</td><td>159,567</td><td>4,044</td><td>0.6312</td><td>-5.0137</td><td>58,759.95</td><td>242.40</td><td>5.86</td><td>1.86</td><td>0.0141</td></tr><tr><td>persist_obs@garch (lr imputed)</td><td>159,567</td><td>4,044</td><td>0.9387</td><td>-0.0000</td><td>9,770.96</td><td>98.85</td><td>1.79</td><td>0.97</td><td>0.0077</td></tr><tr><td>varima (lr imputed)</td><td>73,550</td><td>2,687</td><td>0.9712</td><td>-5.5519</td><td>4,895.63</td><td>69.97</td><td>9.55</td><td>2.29</td><td>0.0127</td></tr><tr><td>persist_obs@varima (lr imputed)</td><td>73,550</td><td>2,687</td><td>0.9956</td><td>-0.0001</td><td>747.27</td><td>27.34</td><td>2.23</td><td>0.96</td><td>0.0057</td></tr></table>
+</div>
+</body></html>

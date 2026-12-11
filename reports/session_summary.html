@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Kategori 1 (Gıda) – Fiyat Geçmişi Baseline'ı: Oturum Özeti</title>
+<style>
+  body{font-family:system-ui,Segoe UI,Arial,sans-serif;max-width:980px;margin:32px auto;padding:0 20px;color:#1c1f24;line-height:1.55}
+  h1{font-size:26px;margin-bottom:4px} h2{margin-top:36px;border-bottom:2px solid #e3e6ea;padding-bottom:6px}
+  .sub{color:#5b6470;margin-top:0}
+  table{border-collapse:collapse;margin:12px 0;font-size:14px;width:100%}
+  th,td{border:1px solid #d8dce1;padding:6px 10px;text-align:right} th{background:#f2f4f7} td:first-child,th:first-child{text-align:left}
+  .box{background:#eef6ff;border-left:4px solid #2f7de1;padding:12px 16px;margin:16px 0}
+  .win{background:#edf8ee;border-left:4px solid #2e9e4f;padding:12px 16px;margin:16px 0}
+  .warn{background:#fff6e5;border-left:4px solid #e0971b;padding:12px 16px;margin:16px 0}
+  .good{color:#1b7f3b;font-weight:600} .bad{color:#b3261e}
+  code{background:#f2f4f7;padding:1px 5px;border-radius:3px}
+</style>
+</head>
+<body>
+<h1>Kategori 1 (Gıda): Fiyat Geçmişiyle Tahmin Baseline'ı</h1>
+<p class="sub">Oturum özeti – 3 Aralık 2026. Tüm sayılar <code>reports/</code> ve <code>data/processed/</code> altındaki çıktılardan; hiçbir şey commit edilmedi.</p>
+
+<div class="win">
+<b>Ana çıkarım:</b> Eksik günleri <b>lineer regresyonla doldurmak</b> yerine <b>NaN bırakmak</b> her modelde belirgin biçimde daha iyi çıktı.
+Persistence hatası NaN'da %0.98, lineer dolguda %1.74; ARIMA %1.35 → %2.45. Bunun yanında hiçbir model
+persistence'ı geçemedi ve eksik-oranı eşiği (%90/80/75/70) sonucu neredeyse değiştirmedi.
+</div>
+
+<h2>1. Amaç ve kurulum</h2>
+<ul>
+  <li><b>Hedef:</b> Kategori 1 (01_Food) için yalnızca fiyat geçmişini gören bir baseline. İmputasyon yok; TÜİK değerleri modele girdi değil, yalnızca değerlendirme hedefi.</li>
+  <li><b>Veri:</b> Tüm kategori-1 marketleri, ürünler ilk kez en geç 31 Ağustos 2026'da görülmüş olanlar, 1 Şubat – 15 Kasım (288 gün). Alt kategori kodu olmayan ürünler dışarıda; kod 0 → 01199.</li>
+  <li><b>Bölünme (genişleyen pencere, günlük 1 adım):</b> train1 Şub–Nis, test1 May–Haz, train2 Tem–Ağu, test2 Eyl–Eki, validasyon 1–15 Kasım.</li>
+  <li><b>Modeller:</b> persistence, ARIMA(1,1,1), SARIMA(1,1,1)(1,0,0,7), AutoARIMA (AIC ızgarası), VARIMA (3'lü ürün grupları), GARCH(1,1). SARIMAX baseline'dan çıkarıldı.</li>
+  <li><b>Senaryolar:</b> eksik oranı filtresi yok / ≤%90 / ≤%80 / ≤%75 / ≤%70; her biri için (a) NaN bırak, (b) ürün başına lineer regresyonla doldur (yalnızca train penceresindeki gerçek günlerden fit). Her alt kategoriden en fazla 300 ürün, toplam yaklaşık 4.4 bin ürün/senaryo.</li>
+  <li><b>Metrik:</b> log-fiyat tek adım tahmin hatasının mutlak ortalaması (%), yalnızca gerçek fiyatı olan günlerde, ortak günler üzerinde.</li>
+</ul>
+
+<h2>2. Verideki sorunlar</h2>
+<ul>
+  <li>Eksiklik çoğunlukla <b>market genelindeki scrape boşluklarından</b> geliyor (tek tek ürünlerden değil).</li>
+  <li>Gürmar: product-id yalnızca 7 Mayıs'tan itibaren, 6 Mayıs – 17 Ağustos arasında scraper kesintisi (275 ürün tekrar ediyor), <code>_1kg</code> satırları atıldı.</li>
+  <li>Başka repodaki (InflationResearchStudy) alt kategori düzeltmeleri çekildi; kalan boşluklar çoğunlukla gıda dışı, bazı Gürmar gıda ürünleri hâlâ boş.</li>
+  <li>İlk koşuda bazı ürünlerde ARIMA/SARIMA patladı. Durağanlık/tersinirlik zorunlu kılındı ve tahmin son fiyattan çok saparsa persistence'a düşülüyor. Reddedilen fit sayısı: NaN varyantında 41–52 (VARIMA 42), lineerde 45–165.</li>
+</ul>
+
+<h2>3. Sonuçlar: ürün düzeyinde tek adım tahmin</h2>
+<p>Ortak günlerde ortalama mutlak log hata (%). <i>persist_obs</i> = son gerçek gözlem.</p>
+
+<h3>NaN bırakılan varyant</h3>
+<table>
+<tr><th>Senaryo</th><th>Ürün</th><th>persistence</th><th>ARIMA</th><th>SARIMA</th><th>AutoARIMA</th></tr>
+<tr><td>Filtre yok</td><td>3 718</td><td class="good">0.978</td><td>1.353</td><td>1.409</td><td>1.325</td></tr>
+<tr><td>≤ %90</td><td>3 974</td><td class="good">0.990</td><td>1.363</td><td>1.421</td><td>1.331</td></tr>
+<tr><td>≤ %80</td><td>4 111</td><td class="good">0.980</td><td>1.349</td><td>1.407</td><td>1.319</td></tr>
+<tr><td>≤ %75</td><td>4 121</td><td class="good">0.975</td><td>1.340</td><td>1.398</td><td>1.312</td></tr>
+<tr><td>≤ %70</td><td>4 203</td><td class="good">0.972</td><td>1.337</td><td>1.394</td><td>1.309</td></tr>
+</table>
+
+<h3>Lineer regresyonla doldurulan varyant</h3>
+<table>
+<tr><th>Senaryo</th><th>persist_obs</th><th>persistence (dolu seriyle)</th><th>ARIMA</th><th>SARIMA</th><th>AutoARIMA</th></tr>
+<tr><td>Filtre yok</td><td>0.978</td><td class="bad">1.744</td><td class="bad">2.445</td><td class="bad">2.564</td><td class="bad">2.405</td></tr>
+<tr><td>≤ %90</td><td>0.990</td><td class="bad">1.761</td><td class="bad">2.453</td><td class="bad">2.574</td><td class="bad">2.424</td></tr>
+<tr><td>≤ %80</td><td>0.980</td><td class="bad">1.740</td><td class="bad">2.425</td><td class="bad">2.546</td><td class="bad">2.396</td></tr>
+<tr><td>≤ %75</td><td>0.975</td><td class="bad">1.729</td><td class="bad">2.413</td><td class="bad">2.535</td><td class="bad">2.385</td></tr>
+<tr><td>≤ %70</td><td>0.972</td><td class="bad">1.728</td><td class="bad">2.409</td><td class="bad">2.533</td><td class="bad">2.385</td></tr>
+</table>
+
+<div class="box">
+<b>Okuma:</b>
+<ul>
+  <li><b>NaN &gt; lineer dolgu</b>, her senaryo ve modelde. Lineer dolguda persistence bile %78 kötüleşiyor, ARIMA yaklaşık %80. Çünkü doldurulan gün sayısı çok ve çizgi, eğitim penceresinin sonrasına uzatıldığında gerçek fiyattan hızla uzaklaşan uydurma bir trend ekliyor; model uydurma değerlere uyum sağlıyor.</li>
+  <li><b>Hiçbir model persistence'ı geçmedi.</b> NaN varyantında ARIMA/SARIMA/AutoARIMA persistence'tan %34–44 daha kötü; pencere bazında test1: 0.598 vs 0.769 (en iyi), test2: 1.459 vs 1.859, val: 0.609 vs 1.013. Literatürle uyumlu (random walk'ı geçmek zor).</li>
+  <li><b>Eşiğin etkisi çok küçük:</b> persistence hatası 0.972–0.990 arasında. Eksik oranı yüksek ürünleri atmak sonucu neredeyse değiştirmiyor.</li>
+  <li><b>GARCH ve VARIMA:</b> GARCH fiyat tahmininde persistence'tan kötü (1.38 vs 1.05, ortak günler). VARIMA da kötü (1.34 vs 1.15). GARCH oynaklık (QLIKE) ölçümü bu veride kullanılamaz çıktı (varyans neredeyse sıfır, tabana takılıyor).</li>
+</ul>
+</div>
+
+<h2>4. TÜİK ile karşılaştırma (daha anlamlı metrik)</h2>
+<p>Fikir: ürün fiyatlarından TÜİK yöntemiyle (aylık ortalama fiyat → Jevons → TÜİK ağırlık ağacı) alt kategori enflasyonu hesaplayıp TÜİK'in açıkladığı 5 haneli alt sınıf aylık değişimiyle kıyaslamak. 49 gıda alt sınıfı, Mart–Kasım 2026; resmî değerler TÜİK Veri Portalı'ndan alındı (<code>tuik_subclass_mom.csv</code>).
+Şimdilik ekibin repodaki hazır çıktıları (tüm ürünler) kullanıldı:</p>
+<table>
+<tr><th>Ölçü</th><th>Değer</th></tr>
+<tr><td>Sınıf-ay sayısı</td><td>384</td></tr>
+<tr><td>Ortalama mutlak fark (bizim − TÜİK)</td><td>4.14 puan (medyan 1.84)</td></tr>
+<tr><td>Ortalama işaretli fark (yanlılık)</td><td>≈ −0.35 puan</td></tr>
+<tr><td>Korelasyon / işaret uyumu</td><td>0.16 / %71</td></tr>
+<tr><td>Ağırlıklı ortalamada ort. mutlak fark</td><td>≈ 1.24 puan</td></tr>
+<tr><td>Karşılaştırma: "enflasyon sıfır" (fiyat persistence'ı)</td><td>4.73</td></tr>
+<tr><td>Karşılaştırma: "geçen ayki resmî değişim"</td><td>5.82</td></tr>
+<tr><td>Web endeksi (aynı sınıf-aylar)</td><td class="good">4.41</td></tr>
+</table>
+<ul>
+  <li>Temmuz–Ağustos'ta sınıfların yalnızca ~%42'sinde web değeri var (scraper kesintisi); bu aylarda hata en büyük (7–8 puan).</li>
+  <li>En büyük sapmalar taze meyve-sebze gibi çok dalgalı sınıflarda (TÜİK'te %50–70 oynayanlar).</li>
+  <li>Web endeksi persistence benchmark'larını ancak hafif geçiyor.</li>
+</ul>
+<div class="warn">
+<b>Dikkat:</b> Bu, ekibin web endeksinin TÜİK ile uyumudur, bir tahmin modelinin başarısı değil. Tek adımlı tahminler gerçek fiyatları neredeyse aynen izlediği için aylığa toplandığında yine web endeksini verir; modelin gerçek becerisini ölçmek için ay başından çok adımlı tahmin gerekir.
+</div>
+
+<h2>5. Sırada ne var</h2>
+<ul>
+  <li><b>Forward fill (modelsiz, TÜİK yöntemli endeks):</b> <code>index_fill_vs_tuik.py</code> koşuldu (tüm gıda ürünleri, 7 haneli kodla). Ham (eksik günler yok sayılır) vs forward fill, TÜİK alt sınıf aylık değişimine karşı, Mart–Kasım:
+    <table>
+    <tr><th>Dolgu</th><th>Senaryo</th><th>Ürün</th><th>Sınıf-ay</th><th>Ort. mutlak fark</th><th>Medyan</th><th>Korelasyon</th></tr>
+    <tr><td>ham</td><td>filtre yok</td><td>121 019</td><td>393</td><td>4.23</td><td>1.97</td><td>0.17</td></tr>
+    <tr><td>ham</td><td>≤ %70</td><td>96 050</td><td>391</td><td>4.18</td><td>1.93</td><td>0.19</td></tr>
+    <tr><td>forward fill</td><td>filtre yok</td><td>121 019</td><td>441</td><td class="good">3.88</td><td>1.85</td><td>0.25</td></tr>
+    <tr><td>forward fill</td><td>≤ %70</td><td>96 050</td><td>441</td><td class="good">3.89</td><td>1.84</td><td>0.25</td></tr>
+    </table>
+    Forward fill bu metrikte hamdan biraz daha iyi (hata ≈ %8 düşük, korelasyon 0.17 → 0.25) ve daha çok sınıf-ayı kapsıyor (441 vs 393). Ürün düzeyindeki tek adım tahminde ise lineer dolgu kötüydü; forward fill'in ürün-düzeyi modellerle karşılaştırması yapılmadı. Sınıf-ay sayıları farklı olduğu için fark kısmen kapsam farkından olabilir. Eşik senaryoları bu metrikte de neredeyse fark yaratmıyor. Tüm senaryolar: <code>reports/tuik_method_scores.csv</code>. Mutlak hata hâlâ yüksek (≈3.9 puan), yani endeks TÜİK'ten ciddi uzak.</li>
+  <li>Aynı TÜİK karşılaştırmasını bizim senaryo setleriyle (eşikler) yapmak.</li>
+  <li>İsteğe bağlı: ay başından çok adımlı tahminle alt kategori enflasyonu değerlendirmesi.</li>
+  <li>Ağırlıklı/medyan hata gibi dalgalı sınıflara dayanıklı özetler.</li>
+</ul>
+
+<h2>6. Dosyalar</h2>
+<ul>
+  <li><code>src/forecasting/load_food.py</code>, <code>scenarios.py</code>, <code>run_baseline.py</code>, <code>report_baseline.py</code>: veri, senaryolar, modeller, rapor</li>
+  <li><code>src/forecasting/tuik_official.py</code>, <code>compare_tuik.py</code>: resmî TÜİK alt sınıf değerleri ve karşılaştırma</li>
+  <li><code>src/forecasting/index_fill_vs_tuik.py</code>: ham vs forward-fill TÜİK-yöntemli endeks (henüz koşulmadı)</li>
+  <li><code>data/processed/food_baseline_errors.parquet</code>, <code>tuik_subclass_mom.csv</code></li>
+</ul>
+</body>
+</html>
