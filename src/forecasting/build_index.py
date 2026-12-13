@@ -381,10 +381,12 @@ def aggregate(store_ret: pd.DataFrame, code: str) -> pd.DataFrame:
     return agg
 
 
-def build(dv: Div | None = None) -> dict[str, pd.DataFrame]:
+def build(dv: Div | None = None, data: dict | None = None, smap: dict | None = None) -> dict[str, pd.DataFrame]:
+    """Index from the division's data, or from `data` (store -> date -> DataFrame) if given,
+    e.g. a subset of products (src/forecasting/freshness.py)."""
     dv = dv or division("01")
-    data = load_all(dv)
-    smap = subclass_map(data, dv)
+    data = load_all(dv) if data is None else data
+    smap = subclass_map(data, dv) if smap is None else smap
     all_dates = sorted({d for s in data.values() for d in s})
     days = pd.date_range(all_dates[0], all_dates[-1], freq="D")
     store_ret = pd.DataFrame(index=days, dtype=float)
