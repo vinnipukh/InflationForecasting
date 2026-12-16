@@ -1,0 +1,13 @@
+series,n,adf_p,kpss_p,verdict
+log index Food,245,0.1832,0.0962,inconclusive
+daily change Food,235,0.0,0.1,stationary
+log index Clothing,233,0.8449,0.01,non-stationary
+daily change Clothing,213,0.2545,0.1,inconclusive
+log index Furnishings,226,0.7566,0.01,non-stationary
+daily change Furnishings,213,0.0009,0.1,stationary
+log index Communication,175,0.8855,0.01,non-stationary
+daily change Communication,173,0.0,0.1,stationary
+log index Personal care,185,0.8795,0.01,non-stationary
+daily change Personal care,173,0.0,0.1,stationary
+log index Total (weighted),175,0.2711,0.01,non-stationary
+daily change Total (weighted),130,0.0,0.1,stationary
