@@ -1,6 +1,6 @@
 # Forecasting December 2026 Inflation from October–November Data
 
-Özyeğin University, Inflation Research Study<br> Group members: Arhan, Doruk, Kadir, Kenan, Onur<br> 17 December 2026
+Özyeğin University, Inflation Research Study<br> Prepared by: Onur<br> 17 December 2026
 
 ## What we did
 
