@@ -375,7 +375,7 @@ def plots(div, hsim, act, w, hd):
     ax.axvline(0, color=C["ink2"], lw=.8)
     ax.set_xlabel("December 2026 m/m, % (monthly average vs November average, as TÜİK)")
     ax.set_title("December 2026 forecast by division (trained on Oct–Nov)")
-    ax.legend(loc="lower right", fontsize=8)
+    ax.legend(loc="upper right", fontsize=8)
     fig.tight_layout()
     fig.savefig(OUT / "division_forecast.png")
     plt.close(fig)

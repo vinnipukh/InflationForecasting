@@ -60,7 +60,7 @@ The headline combines the division paths draw by draw with the **TÜİK 2026 bas
 
 ## 2. Model selection and diagnostics
 
-- **BIC chooses ARIMA(0,0,0), drift plus noise, in 9 of 13 divisions.** The rest:
+- **BIC chooses ARIMA(0,0,0), drift plus noise, in 8 of 13 divisions.** The rest:
   - food: ARIMA(0,0,0)(1,0,0)₇, a weekly AR term;
   - housing: ARIMA(1,0,0);
   - transport and restaurants: ARIMA(0,0,1), one MA term;
