@@ -50,6 +50,7 @@ TRAIN = (pd.Timestamp("2026-10-02"), pd.Timestamp("2026-12-01"))   # returns →
 DEC0, JAN1 = pd.Timestamp("2026-12-01"), pd.Timestamp("2027-01-01")
 H = (JAN1 - DEC0).days                                               # 31
 MIN_COVER = 0.5   # services (fees, tuition) are scraped every few days; gaps <= 45 d are interpolated
+MIN_DAYS = 0.9    # share of days a division needs for an observed monthly average
 STEP_ZERO = 0.8
 MATCH_RATIO = 0.5      # scraper break = matched SKUs in a month < 50 % of the month before (or after) …
 BREAK_PP = 10.0        # … together with a |change| > 10 % in that month (a big move resting on broken data)
@@ -72,8 +73,12 @@ def pct(logsum):
 
 
 def avg_mom(r: pd.Series, month: str) -> float:
-    """Observed TÜİK-style m/m: mean level of `month` / mean level of the month before − 1."""
+    """Observed TÜİK-style m/m: mean level of `month` / mean level of the month before − 1.
+    NaN unless both months have data on >= MIN_DAYS of their days: days without data are not "no change"."""
     m = pd.Period(month, "M")
+    need = pd.date_range(max((m - 1).start_time, r.index[0]), m.end_time.normalize())
+    if r.reindex(need).notna().mean() < MIN_DAYS:
+        return np.nan
     c = r.fillna(0).cumsum()
     c = pd.concat([pd.Series([0.0], index=[c.index[0] - pd.Timedelta(days=1)]), c])   # base day level
     lvl = np.exp(c / 100)
@@ -90,9 +95,9 @@ def month_avg_draws(r: pd.Series, sims: np.ndarray, t0: str) -> np.ndarray:
     t0 = pd.Timestamp(t0)
     prev = pd.Period(t0, "M") - 1
     n_cur = pd.Period(t0, "M").days_in_month
-    obs = r.loc[prev.start_time + pd.Timedelta(days=1):t0].fillna(0)
-    lprev = -obs[::-1].cumsum()[::-1]   # value at date s = log level on s−1 (whole previous month) rel. to t0
-    prev_avg = np.exp(lprev.to_numpy() / 100).mean()
+    obs = r.loc[prev.start_time + pd.Timedelta(days=1):t0]
+    lprev = -obs.fillna(0)[::-1].cumsum()[::-1]   # value at date s = log level on s−1 (previous month) rel. to t0
+    prev_avg = np.exp(lprev[obs.notna()].to_numpy() / 100).mean()   # days before a division's first data are left out
     cum = np.vstack([np.zeros(sims.shape[1]), np.cumsum(sims[:n_cur - 1], axis=0)])
     return (np.exp(cum / 100).mean(axis=0) / prev_avg - 1) * 100
 
