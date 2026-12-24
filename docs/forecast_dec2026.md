@@ -13,16 +13,16 @@
 
 The m/m change is defined as TÜİK defines it: the **December average price level against the November average**. On the ASYU paper's 1st-to-1st convention (1 Dec → 1 Jan), the headline forecast is +1.39 % (95 % band −0.08 … 2.91).
 
-**Why October and November.** These are the first two months after the 2026 scraping gap in which every division is scraped daily. No imputation is needed, and store coverage is stable. The model is fitted **only** on the 61 daily returns from 2 Oct to 1 Dec, which move the level from 1 Oct to 1 Dec. December data is never used for fitting.
+**Why October and November.** These are the best-covered months after the 2026 scraping gap. Eight divisions (80 % of the basket) have data on every day of both. Five start later (first return: 06 on 14 Oct, 02 on 16 Oct, 10 and 11 on 18 Oct, 12 on 21 Oct); November is complete for all 13. The model is fitted **only** on the daily returns from 2 Oct to 1 Dec: 61 days for the eight divisions, 42–49 for the other five. December data is never used for fitting.
 
 **How reliable are October and November, measured against TÜİK?**
 
-| | Scraped (average method) | TÜİK |
-|---|---|---|
-| October headline | **2.73 %** | **2.58 %** |
-| November headline | **1.18 %** | **1.11 %** |
+| | Scraped (average method, 8 divisions) | TÜİK, same 8 divisions | TÜİK headline |
+|---|---|---|---|
+| October | **3.21 %** | **3.29 %** | 2.58 % |
+| November | **1.23 %** | **1.32 %** | 1.11 % |
 
-The headline is within 0.15 pp of TÜİK in October and 0.07 pp in November. It covers the 10 divisions with a value (94 % of the basket; 02, 10 and 12 are left out). Over the same 10 divisions TÜİK is 2.87 % and 1.18 %. *(Corrected 24 Dec 2026: the first version gave 2.57 % and 1.12 % because `wavg` counted the three missing divisions as 0 %. The December forecast is not affected.)* Some of November's match comes from errors that cancel out: clothing reads too high (+6.0 % vs 0.83) and rent too low (housing −0.3 % vs 1.39, see §5). The divisions are noisier than the headline.
+Over the 8 divisions with complete data (80 % of the basket; 02, 06, 10, 11 and 12 are left out), scraped inflation is within 0.1 pp of TÜİK in both months. *(Corrected 24 Dec 2026. Earlier versions gave 2.57 % / 1.12 %: `wavg` counted divisions 02, 10 and 12 as 0 %. Then 2.73 % / 1.18 %: `avg_mom` still treated the days before the first data of 06 and 11 as unchanged prices. The same fix in the rehearsal moved it from 1.60 % to 1.61 %. The December forecast is not affected.)* Some of November's match comes from errors that cancel out: clothing reads too high (+6.0 % vs 0.83) and rent too low (housing −0.3 % vs 1.39, see §5). The divisions are noisier than the headline.
 
 ---
 
@@ -66,7 +66,7 @@ The headline combines the division paths draw by draw with the **TÜİK 2026 bas
   - transport and restaurants: ARIMA(0,0,1), one MA term;
   - insurance: bootstrap (step-like).
 - **Diagnostics.** Ljung–Box p > 0.05 for every division. ARCH-LM does not reject anywhere (p ≥ 0.5), so GARCH is not used. This matches the full-sample study in `docs/forecasting.md`.
-- **What this means.** With 61 days of data, the honest forecast is "recent drift ± uncertainty". ARIMA adds little to the drift benchmark: headline 1.22 % vs 1.36 %.
+- **What this means.** With at most 61 days of data, the honest forecast is "recent drift ± uncertainty". ARIMA adds little to the drift benchmark: headline 1.22 % vs 1.36 %.
 - **Food VAR / VARMA cross-check:**
   - inputs: A101, Şok, Migros and Hakmar, the top-weight stores with complete rows (37 days);
   - all lag criteria choose p = 0, so there are no cross-store dynamics;
@@ -81,18 +81,18 @@ The headline combines the division paths draw by draw with the **TÜİK 2026 bas
 | 03 Clothing | 19 | 70 % | ARIMA(0,0,0) | 15.97 / 12.58 | 5.99 / 0.83 | **1.58** | −3.37 … 6.64 |
 | 04 Housing | 48 | 58 % | ARIMA(1,0,0) | 2.94 / 2.84 | −0.30 / 1.39 | **0.37** | −1.87 … 2.67 |
 | 05 Furnishings | 30 | 100 % | ARIMA(0,0,0) | 1.27 / 0.82 | 0.86 / 0.34 | **0.44** | −0.24 … 1.12 |
-| 06 Health | 18 | 86 % | ARIMA(0,0,0) | −0.02 / 0.50 | 1.56 / 0.08 | **1.80** | 0.55 … 3.08 |
+| 06 Health | 18 | 86 % | ARIMA(0,0,0) | – / 0.50 | – / 0.08 | **1.80** | 0.55 … 3.08 |
 | 07 Transport | 19 | 79 % | ARIMA(0,0,1) | 1.11 / 2.02 | 1.38 / 0.75 | **0.67** | −0.24 … 1.51 |
 | 08 Communication | 14 | 80 % | ARIMA(0,0,0) | −0.64 / 1.15 | −0.29 / −0.02 | **0.97** | −3.19 … 5.28 |
 | 09 Recreation | 25 | 83 % | ARIMA(0,0,0) | 2.30 / 0.33 | 1.01 / 1.27 | **1.57** | 0.19 … 2.93 |
 | 10 Education | 11 | 92 % | ARIMA(0,0,0) | – / 0.24 | – / 0.01 | **0.77** | −2.86 … 4.70 |
-| 11 Restaurants & hotels | 24 | 49 % | ARIMA(0,0,1) | −0.07 / 0.47 | 0.74 / 0.43 | **1.76** | 0.25 … 3.25 |
+| 11 Restaurants & hotels | 24 | 49 % | ARIMA(0,0,1) | – / 0.47 | – / 0.43 | **1.76** | 0.25 … 3.25 |
 | 12 Insurance & finance | 6 | 46 % | bootstrap | – / 0.59 | – / 0.66 | **0.12** | 0.03 … 0.43 |
 | 13 Personal care & misc. | 31 | 75 % | ARIMA(0,0,0) | 1.85 / 0.32 | 2.31 / 1.86 | **5.19** | 1.14 … 9.31 |
-| **Headline** | | | | **2.73 / 2.58** | **1.18 / 1.11** | **1.22** | **0.40 … 2.02** |
+| **Headline** (Oct, Nov: 8 divisions / TÜİK all) | | | | **3.21 / 2.58** | **1.23 / 1.11** | **1.22** | **0.40 … 2.02** |
 
 Notes on the table:
-- **"–":** the average method needs the whole previous month, and these divisions' scraping started in mid-September or later.
+- **"–":** the average method needs the whole previous month, and these divisions' usable data starts in mid-October or later.
 - **Weight kept:** the share of the division's store weight that passes the roster, coverage and scraper-break rules.
 - **Housing:** rent comes from asking prices on Hepsiemlak listings, which are biased low (see §5).
 
@@ -104,7 +104,7 @@ Notes on the table:
 
 | | Model | 95 % band | Drift | Naive (Nov = Oct) | **TÜİK Nov** |
 |---|---|---|---|---|---|
-| Headline | **1.60** | 0.82 … 2.38 | 1.67 | 2.62 | **1.11** |
+| Headline | **1.61** | 0.83 … 2.39 | 1.67 | 2.71 | **1.11** |
 | Food | **1.42** | −0.17 … 2.97 | 1.41 | 2.17 | **2.24** |
 
 - **Headline.** TÜİK's 1.11 is **inside** the 95 % band, and the model is closer than both benchmarks. Most of the remaining gap comes from clothing. October's new-season jump (+16 %) is extrapolated into November (forecast +12.9 %, TÜİK 0.83). A model trained on a single month cannot know that the jump is seasonal. Clothing carries 7.9 % of the headline weight.
@@ -123,7 +123,7 @@ Notes on the table:
 
 ## 5. Caveats
 
-1. **Short sample.** Sixty-one days cannot identify seasonality. December effects such as the Black Friday aftermath and year-end price lists are not in the model.
+1. **Short sample.** Sixty-one days (42–49 for five divisions) cannot identify seasonality. December effects such as the Black Friday aftermath and year-end price lists are not in the model.
 2. **Scraped level vs TÜİK.** Our matched-model Jevons index runs **below TÜİK for food** (Oct 2.17 vs 3.50, Nov 0.47 vs 2.24). Matched products miss price rises that come in through new items, so the food forecast is probably low.
 3. **Rent is measured from asking prices.** A Hepsiemlak listing's asking price rarely changes while the flat is advertised; rent increases enter through new listings, which a matched-model index does not follow. TÜİK measures what sitting tenants pay. Scraped rent therefore runs **below** TÜİK (the median city reads −0.9 % in Oct and −0.3 % in Nov), and the housing forecast (+0.37 %) is probably low. Housing still matches TÜİK in October (2.94 vs 2.84); this is partly luck, because the other housing stores offset the low rent reading.
 4. **Representativeness.** In insurance and restaurants, the daily roster covers less than half of the division's store weight. These forecasts are indicative only.

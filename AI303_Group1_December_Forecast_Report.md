@@ -4,10 +4,10 @@
 
 ## What I did
 
-October and November 2026 are the first two months in which our scrapers collected prices **every day for all 13 CPI groups**, with no gaps to fill. I used only these two months to forecast December 2026 inflation.
+I used only October and November 2026 to forecast December 2026 inflation, because these months have the best coverage. Eight of the 13 CPI groups (80 % of the basket) have prices for every day of both months. The other five (alcohol & tobacco, health, education, restaurants & hotels, insurance) started in mid-October or later. **November is the first month with every day for all 13 groups.**
 
 - **Data.** Daily price indices for the 13 COICOP groups, built from the stores tracked by our daily scraping audit. The sources include supermarkets, clothing chains, rent listings in 73 cities, energy and transport tariffs, and service prices.
-- **Model.** For each group I fitted an ARIMA model to the 61 daily price changes of October and November and chose the model by BIC. I tested the residuals for leftover autocorrelation (Ljung–Box) and for volatility clustering (ARCH-LM). For food I also fitted a VAR / VARMA model across the largest supermarket chains.
+- **Model.** For each group I fitted an ARIMA model to the daily price changes of October and November (61 days for eight groups, 42–49 for the five that started later) and chose the model by BIC. I tested the residuals for leftover autocorrelation (Ljung–Box) and for volatility clustering (ARCH-LM). For food I also fitted a VAR / VARMA model across the largest supermarket chains.
 - **Headline.** I simulated 2,000 possible paths for December for each group and combined the groups with **TÜİK's 2026 basket weights**.
 - **Definition.** I define monthly inflation the way TÜİK does: the **average price level of December against the average of November**.
 
@@ -15,14 +15,14 @@ October and November 2026 are the first two months in which our scrapers collect
 
 I compared our scraped inflation with TÜİK's official figures for the same months:
 
-| | Our scraped data | TÜİK |
-|---|---|---|
-| October 2026, headline CPI | **2.73 %** | **2.58 %** |
-| November 2026, headline CPI | **1.18 %** | **1.11 %** |
+| | Our scraped data (8 groups) | TÜİK, same 8 groups | TÜİK, all groups |
+|---|---|---|---|
+| October 2026 | **3.21 %** | **3.29 %** | 2.58 % |
+| November 2026 | **1.23 %** | **1.32 %** | 1.11 % |
 
-At the headline level, our data is within 0.15 percentage points of TÜİK in October and 0.07 in November. The scraped figures cover 10 of the 13 groups (94 % of the basket), because alcohol & tobacco, education and insurance had no full month to compare with. Individual groups are noisier. Clothing reads too high in November (+6.0 % vs 0.83 %) and rent too low (housing −0.3 % vs 1.39 %), and part of the November match comes from these two errors cancelling out.
+A monthly figure needs prices for that month and the month before, so it exists for only eight groups. For these groups together, our data is within 0.1 percentage points of TÜİK in both months. TÜİK's all-groups figures are lower mainly because the five missing groups changed little (0.2–0.6 % in October). Individual groups are noisier. Clothing reads too high in November (+6.0 % vs 0.83 %) and rent too low (housing −0.3 % vs 1.39 %), and part of the November match comes from these two errors cancelling out.
 
-*Correction, 24 December 2026: the first version gave 2.57 % and 1.12 %, because the three groups without a figure were counted as 0 % instead of being left out. The December forecast is not affected.*
+*Corrections, 24 December 2026: earlier versions gave 2.57 % and 1.12 %, then 2.73 % and 1.18 %. They counted groups or days without data as "no price change". They also said that all 13 groups were scraped every day in October. The December forecast is not affected.*
 
 ## The forecast
 
@@ -47,9 +47,9 @@ The tests found no volatility clustering in any group, so a GARCH model was not 
 
 | Forecast for November | Headline |
 |---|---|
-| My model | 1.60 % (95 % range 0.82 … 2.38 %) |
+| My model | 1.61 % (95 % range 0.83 … 2.39 %) |
 | Simple trend (October's average daily change) | 1.67 % |
-| "Same as last month" | 2.62 % |
+| "Same as last month" | 2.71 % |
 | **TÜİK, actual** | **1.11 %** |
 
 The actual value is inside the model's 95 % range, and the model beats both simple benchmarks. Most of the remaining error comes from clothing. October's new-season price increase was extended into November, and one month of data cannot tell that it is seasonal.
@@ -73,7 +73,7 @@ The rule I used removes a store only if the number of products that can be follo
 
 ## Limitations
 
-- **Short data.** Two months are too short to learn seasonal effects such as the end-of-year price lists, so December's seasonal pattern is not in the model.
+- **Short data.** Two months (six to seven weeks for five groups) are too short to learn seasonal effects such as the end-of-year price lists, so December's seasonal pattern is not in the model.
 - **Scraped food runs below TÜİK.** My food index is lower than TÜİK's (October 2.2 % vs 3.5 %), because it follows the same products over time and misses price increases that come with new products. The food forecast is therefore probably too low.
 - **Rent from advert prices.** The rent data comes from listing prices, which rarely change while a flat is advertised. TÜİK measures the rent tenants actually pay. My housing forecast (+0.37 %) is therefore probably too low.
 - **Some services are covered thinly.** Our scrapers cover less than half of the store weight in insurance and restaurants.
