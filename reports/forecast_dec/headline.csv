@@ -1,2 +1,2 @@
 weight_covered_of_basket,dec_mean,dec_lo80,dec_hi80,dec_lo95,dec_hi95,dec_p2p_mean,dec_p2p_lo95,dec_p2p_hi95,dec_drift,reh_nov_fc,reh_nov_lo95,reh_nov_hi95,reh_nov_drift,reh_nov_naive,scraped_oct,scraped_nov,scraped_oct_avg,scraped_nov_avg,tuik_oct_same_div,tuik_nov_same_div,tuik_headline_oct,tuik_headline_nov,check_days,check_to,check_actual,check_fc_mean,check_lo95,check_hi95
-1.000,1.225,0.706,1.749,0.401,2.017,1.386,-0.084,2.913,1.365,1.604,0.821,2.384,1.665,2.618,1.860,1.034,2.570,1.116,2.721,1.119,2.580,1.110,10,2026-12-11,-0.270,0.329,-0.421,1.063
+1.000,1.225,0.706,1.749,0.401,2.017,1.386,-0.084,2.913,1.365,1.604,0.821,2.384,1.665,2.618,1.860,1.034,2.729,1.185,2.873,1.180,2.580,1.110,10,2026-12-11,-0.270,0.329,-0.421,1.063

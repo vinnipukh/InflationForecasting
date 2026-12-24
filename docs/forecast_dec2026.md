@@ -19,10 +19,10 @@ The m/m change is defined as TÜİK defines it: the **December average price lev
 
 | | Scraped (average method) | TÜİK |
 |---|---|---|
-| October headline | **2.57 %** | **2.58 %** |
-| November headline | **1.12 %** | **1.11 %** |
+| October headline | **2.73 %** | **2.58 %** |
+| November headline | **1.18 %** | **1.11 %** |
 
-Both months match TÜİK to within 0.01 pp at the headline level. Some of November's match comes from errors that cancel out: clothing reads too high (+6.0 % vs 0.83) and rent too low (housing −0.3 % vs 1.39, see §5). The divisions are noisier than the headline.
+The headline is within 0.15 pp of TÜİK in October and 0.07 pp in November. It covers the 10 divisions with a value (94 % of the basket; 02, 10 and 12 are left out). Over the same 10 divisions TÜİK is 2.87 % and 1.18 %. *(Corrected 24 Dec 2026: the first version gave 2.57 % and 1.12 % because `wavg` counted the three missing divisions as 0 %. The December forecast is not affected.)* Some of November's match comes from errors that cancel out: clothing reads too high (+6.0 % vs 0.83) and rent too low (housing −0.3 % vs 1.39, see §5). The divisions are noisier than the headline.
 
 ---
 
@@ -89,7 +89,7 @@ The headline combines the division paths draw by draw with the **TÜİK 2026 bas
 | 11 Restaurants & hotels | 24 | 49 % | ARIMA(0,0,1) | −0.07 / 0.47 | 0.74 / 0.43 | **1.76** | 0.25 … 3.25 |
 | 12 Insurance & finance | 6 | 46 % | bootstrap | – / 0.59 | – / 0.66 | **0.12** | 0.03 … 0.43 |
 | 13 Personal care & misc. | 31 | 75 % | ARIMA(0,0,0) | 1.85 / 0.32 | 2.31 / 1.86 | **5.19** | 1.14 … 9.31 |
-| **Headline** | | | | **2.57 / 2.58** | **1.12 / 1.11** | **1.22** | **0.40 … 2.02** |
+| **Headline** | | | | **2.73 / 2.58** | **1.18 / 1.11** | **1.22** | **0.40 … 2.02** |
 
 Notes on the table:
 - **"–":** the average method needs the whole previous month, and these divisions' scraping started in mid-September or later.

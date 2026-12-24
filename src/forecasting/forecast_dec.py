@@ -316,9 +316,12 @@ def main():
     h_act = float(pct((act.iloc[:kk] * w).sum(axis=1).sum())) if kk else np.nan
     h_fck = pct(hsim[:kk].sum(axis=0)) if kk else np.array([np.nan])
 
-    def wavg(col):
-        d = div.set_index("division").reindex(have)[col]
-        return float((d * w).sum())
+    def wavg(col, only=None):
+        """TÜİK-weighted mean over the divisions that have a value (in `only` too, if given). Weights are
+        renormalised, so a division without a value is left out instead of counting as 0 %."""
+        d = div.set_index("division").reindex(have)
+        ok = d[col].notna() & (d[only].notna() if only else True)
+        return float((d[col] * w)[ok].sum() / w[ok].sum()) if ok.any() else np.nan
 
     headline = {
         "divisions": have, "weights": w.round(4).to_dict(),
@@ -334,7 +337,8 @@ def main():
         "reh_nov_naive": wavg("reh_nov_naive"),
         "scraped_oct": wavg("scraped_oct"), "scraped_nov": wavg("scraped_nov"),
         "scraped_oct_avg": wavg("scraped_oct_avg"), "scraped_nov_avg": wavg("scraped_nov_avg"),
-        "tuik_oct_same_div": wavg("tuik_oct"), "tuik_nov_same_div": wavg("tuik_nov"),
+        "tuik_oct_same_div": wavg("tuik_oct", only="scraped_oct_avg"),
+        "tuik_nov_same_div": wavg("tuik_nov", only="scraped_nov_avg"),
         "tuik_headline_oct": tuik.get(("2026-10", "00")), "tuik_headline_nov": tuik.get(("2026-11", "00")),
         "check_days": kk, "check_to": str(act.index[kk - 1].date()) if kk else "",
         "check_actual": h_act, "check_fc_mean": float(np.mean(h_fck)),

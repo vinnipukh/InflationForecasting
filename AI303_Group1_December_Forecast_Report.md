@@ -17,10 +17,12 @@ I compared our scraped inflation with TÜİK's official figures for the same mon
 
 | | Our scraped data | TÜİK |
 |---|---|---|
-| October 2026, headline CPI | **2.57 %** | **2.58 %** |
-| November 2026, headline CPI | **1.12 %** | **1.11 %** |
+| October 2026, headline CPI | **2.73 %** | **2.58 %** |
+| November 2026, headline CPI | **1.18 %** | **1.11 %** |
 
-At the headline level, our data matches TÜİK within 0.01 percentage points in both months. Individual groups are noisier. Clothing reads too high in November (+6.0 % vs 0.83 %) and rent too low (housing −0.3 % vs 1.39 %), and part of the November match comes from these two errors cancelling out.
+At the headline level, our data is within 0.15 percentage points of TÜİK in October and 0.07 in November. The scraped figures cover 10 of the 13 groups (94 % of the basket), because alcohol & tobacco, education and insurance had no full month to compare with. Individual groups are noisier. Clothing reads too high in November (+6.0 % vs 0.83 %) and rent too low (housing −0.3 % vs 1.39 %), and part of the November match comes from these two errors cancelling out.
+
+*Correction, 24 December 2026: the first version gave 2.57 % and 1.12 %, because the three groups without a figure were counted as 0 % instead of being left out. The December forecast is not affected.*
 
 ## The forecast
 
