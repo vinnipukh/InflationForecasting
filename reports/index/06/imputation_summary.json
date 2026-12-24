@@ -1,0 +1,26 @@
+{
+  "division": "06",
+  "folder": "06_Health",
+  "draws": 20,
+  "seed": 20261120,
+  "first_day": "2026-05-29",
+  "last_day": "2026-11-20",
+  "fill_from": "2026-03-01",
+  "days": 265,
+  "days_lt3_stores_observed": 229,
+  "days_lt3_stores_after_imputation": 0,
+  "days_aggregate_fill": 226,
+  "days_with_backcast": 245,
+  "audit_stores_daily": 20,
+  "audit_stores_in_index": 20,
+  "audit_stores_not_in_index": [],
+  "stores_in_index_not_in_audit": [
+    "Dentist",
+    "Physical_Therapy"
+  ],
+  "mean_imputed_weight_share": 0.8988539235621426,
+  "mean_backcast_weight_share": 0.8950251692865163,
+  "confidence": "low",
+  "cum_change_pct_obs": 1.8427080000000018,
+  "cum_change_pct_imputed_mean": 22.795377403255955
+}

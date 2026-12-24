@@ -1,0 +1,458 @@
+[02 02_Alcohol_Tobacco] days 2026-10-15 → 2026-11-20 (37), stores 16, comparisons 501
+days with 0 stores: 1, with >=3 stores: 35
+index_branch final 100.52, index_equal final 100.52
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-10-01        100.00       100.00           NaN
+2026-11-01        100.03       100.03          0.03
+store final index:
+ AntalyaHurses       100.0
+AydinHavadisleri    100.0
+BirGun              100.0
+Butikicki           100.0
+EnUcuzFiyatlari     100.0
+HaberGazetesi       100.0
+KarekodMetro        100.0
+KarekodMigros       100.0
+KarekodSigara       100.0
+MilliGazete         100.0
+RizeTakip           100.0
+WOWTURKEY           100.0
+IyiSarap            100.2
+TekelList           100.7
+AlkolFiyatlari      100.7
+PiyasaDetay         106.4
+=== done 02
+[03 03_Clothing] days 2026-03-04 → 2026-11-20 (262), stores 23, comparisons 1992
+days with 0 stores: 1, with >=3 stores: 190
+index_branch final 61.28, index_equal final 62.75
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-03-01        100.00       100.00           NaN
+2026-04-01         99.70        97.85         -0.30
+2026-05-01         96.30        94.79         -3.40
+2026-06-01         96.02        94.38         -0.30
+2026-07-01         77.42        77.74        -19.37
+2026-08-01         70.83        71.11         -8.52
+2026-09-01         67.65        68.47         -4.49
+2026-10-01         65.63        66.72         -2.98
+2026-11-01         62.86        63.90         -4.23
+store final index:
+ Vakko               45.6
+Loft                73.7
+Mudo                78.2
+Altınyıldız         80.3
+addax               83.6
+Avva                87.6
+Colins              87.7
+adL                 90.0
+LCWaikiki           90.5
+Defacto             92.3
+Civil               94.2
+Stradivarius        95.2
+Koton               96.6
+Zara                98.6
+Lufian              99.4
+PullandBear         99.5
+DryCenter          100.0
+Temiz              100.0
+TerzilerOdasi      100.0
+DryCleanExpress    100.0
+H&M                100.1
+beymenclub         100.3
+Bershka            105.9
+=== done 03
+[04 04_Housing] days 2025-01-01 → 2026-11-20 (689), stores 54, comparisons 4623
+days with 0 stores: 1, with >=3 stores: 687
+index_branch final 170.88, index_equal final 170.88
+            index_branch  index_equal  mom_branch_%
+date                                               
+2025-01-01        100.00       100.00           NaN
+2025-02-01        102.37       102.37          2.37
+2025-03-01        103.46       103.46          1.06
+2025-04-01        104.00       104.00          0.52
+2025-05-01        112.07       112.07          7.76
+2025-06-01        112.07       112.07          0.00
+2025-07-01        119.97       119.97          7.05
+2025-08-01        122.17       122.17          1.83
+2025-09-01        122.17       122.17          0.00
+2025-10-01        126.12       126.12          3.23
+2025-11-01        129.13       129.13          2.39
+2025-12-01        131.42       131.42          1.77
+2026-01-01        134.54       134.54          2.37
+2026-02-01        136.37       136.37          1.36
+2026-03-01        139.33       139.33          2.17
+2026-04-01        140.49       140.49          0.83
+2026-05-01        144.94       144.94          3.17
+2026-06-01        150.50       150.50          3.84
+2026-07-01        153.14       153.14          1.75
+2026-08-01        152.82       152.82         -0.21
+2026-09-01        153.96       153.96          0.75
+2026-10-01        160.07       160.07          3.96
+2026-11-01        161.57       161.57          0.94
+store final index:
+ Sahibinden/Kayseri                                       93.1
+Sahibinden/MuglaDenizliAydin/Aydin                       95.5
+Sahibinden/Kırşehir                                      96.4
+Sahibinden/Çorum                                         97.4
+Hepsiemlak                                               97.9
+Sahibinden/Kütahya                                       98.4
+Emlakjet                                                 98.7
+Sahibinden/Bilecik                                       98.8
+Sahibinden/Duzce_Kocaeli_Sakarya/Duzce                   98.8
+Sahibinden/Samsun                                        98.9
+Sahibinden/Eskisehir_Bolu_Bartın_Zonguldak/Bolu          99.7
+Sahibinden/Eskisehir_Bolu_Bartın_Zonguldak/Bartın        99.7
+Sahibinden/Ordu                                          99.9
+Sahibinden/Siirt                                         99.9
+Mogaz                                                   100.0
+Sahibinden/ErzurumErzincanBayburt/Erzincan              100.0
+Sahibinden/Çankırı                                      100.1
+Sahibinden/MuglaDenizliAydin/Denizli                    100.1
+Sahibinden/Eskisehir_Bolu_Bartın_Zonguldak/Eskişehir    100.1
+Sahibinden/Sinop                                        100.2
+Sahibinden/Duzce_Kocaeli_Sakarya/Sakarya                100.6
+Sahibinden/Eskisehir_Bolu_Bartın_Zonguldak/Zonguldak    100.9
+Sahibinden/Bursa                                        101.2
+Sahibinden/Sivas                                        101.6
+Sahibinden/Kırıkkale                                    101.7
+Sahibinden/Yalova                                       101.7
+Sahibinden/Ardahan                                      101.8
+Sahibinden/Giresun                                      102.0
+Yakgelsin                                               102.1
+Sahibinden/MuglaDenizliAydin/Mugla                      102.6
+Izmirgaz                                                103.0
+Sahibinden/Mersin                                       104.5
+Sahibinden/Burdur                                       104.9
+Sahibinden/Iğdır                                        105.1
+Sahibinden/Izmir                                        105.4
+Sahibinden/Ankara                                       105.4
+Sahibinden/Kastamonu                                    105.7
+Odunal                                                  105.9
+Sahibinden/Şırnak                                       106.4
+Sahibinden/Adana                                        106.5
+Sahibinden/Isparta                                      106.5
+Sahibinden/IstanbulAvrupa                               106.6
+Sahibinden/Tokat                                        106.8
+Sahibinden/Ağrı                                         107.2
+Sahibinden/ErzurumErzincanBayburt/Erzurum               107.8
+Sahibinden/Batman                                       109.7
+Sahibinden/VanBitlisMusHakkari                          111.4
+Milangaz                                                112.1
+Ipragaz                                                 113.1
+Sahibinden/Duzce_Kocaeli_Sakarya/Kocaeli                119.6
+Armut                                                   154.6
+EPDK                                                    156.1
+Aygaz                                                   213.0
+TKI                                                     223.4
+=== done 04
+[05 05_Furnishings] days 2026-03-11 → 2026-11-20 (255), stores 31, comparisons 2684
+days with 0 stores: 1, with >=3 stores: 192
+index_branch final 108.66, index_equal final 106.45
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-03-01        100.00       100.00           NaN
+2026-04-01        101.26       101.31          1.26
+2026-05-01        103.37       103.44          2.09
+2026-06-01        103.30       103.01         -0.07
+2026-07-01        103.39       103.33          0.08
+2026-08-01        103.43       103.37          0.04
+2026-09-01        104.36       104.99          0.91
+2026-10-01        107.17       106.95          2.69
+2026-11-01        108.47       106.12          1.21
+store final index:
+ ConstructionSuppliesMarkets/Koctas              87.9
+HomeGoods/LCW Home                              92.0
+HomeGoods/jysk                                  96.3
+ConstructionSuppliesMarkets/Nalburtek           97.0
+HomeGoods/Bellona                               97.9
+HomeGoods/MediaMarkt                            99.0
+ConstructionSuppliesMarkets/Yapıyoz             99.7
+HomeGoods/Ikea                                 100.1
+ConstructionSuppliesMarkets/HanCivata          100.2
+ConstructionSuppliesMarkets/LoyaMakina         100.5
+HomeGoods/Armut                                100.5
+HomeGoods/Vestel                               101.0
+ConstructionSuppliesMarkets/Nalburcuk          101.3
+HomeGoods/MadameCoco                           101.4
+HomeGoods/Chakra                               101.5
+HomeGoods/Vivense                              101.7
+ConstructionSuppliesMarkets/Nalburdayim        101.7
+HomeGoods/Tchibo                               102.1
+ConstructionSuppliesMarkets/Hausmart           102.1
+HomeGoods/Karaca                               102.3
+HomeGoods/OnlineKombi                          103.8
+ConstructionSuppliesMarkets/AfeksYapiMarket    104.1
+HomeGoods/EnglishHome                          104.3
+ConstructionSuppliesMarkets/Nalburadam         105.1
+ConstructionSuppliesMarkets/Ereyon             105.9
+ConstructionSuppliesMarkets/TasciYapiMarket    106.4
+ConstructionSuppliesMarkets/Bauhaus            107.6
+ConstructionSuppliesMarkets/FiltasYapi         114.3
+ConstructionSuppliesMarkets/SanatYapiOnline    114.5
+HomeGoods/Istikbal                             115.0
+ConstructionSuppliesMarkets/yapimaks           115.5
+=== done 05
+[06 06_Health] days 2026-05-29 → 2026-11-20 (176), stores 22, comparisons 531
+days with 0 stores: 137, with >=3 stores: 36
+index_branch final 101.84, index_equal final 101.84
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-05-01        100.00       100.00           NaN
+2026-06-01        100.00       100.00          0.00
+2026-07-01        100.00       100.00          0.00
+2026-08-01        100.00       100.00          0.00
+2026-09-01        100.00       100.00          0.00
+2026-10-01        100.00       100.00          0.00
+2026-11-01        100.04       100.04          0.04
+store final index:
+ Lensci                           99.8
+Selcukecza                       99.9
+AduHastanesi                    100.0
+Physical_Therapy                100.0
+LensOptikal                     100.0
+LensMarket                      100.0
+Kav_Ttb                         100.0
+SgkKatilimPayi                  100.0
+KSHFT                           100.0
+ido_org                         100.0
+GozumOptik                      100.0
+Fizyoterapistimiz               100.0
+Diagnostic&Surgical Services    100.0
+Dentist                         100.0
+AntalyaDisKlinik                100.0
+IstanbulLaboratuvarlari         100.0
+Medikalcim                      100.2
+LensOptik                       100.3
+Armut                           100.5
+Baymedikal                      103.5
+Poylin                          109.8
+KasTipMerkezi                   126.5
+=== done 06
+[07 07_Transport] days 2026-08-11 → 2026-11-20 (102), stores 21, comparisons 632
+days with 0 stores: 1, with >=3 stores: 45
+index_branch final 107.14, index_equal final 107.14
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-08-01        100.00       100.00           NaN
+2026-09-01        106.92       106.92          6.92
+2026-10-01        106.99       106.99          0.06
+2026-11-01        106.99       106.99          0.00
+store final index:
+ VehiclePrices/Decathlon          99.3
+VehiclePrices/Toyota            100.0
+VehiclePrices/Hyundai           100.0
+VehiclePrices/Euromaster        100.0
+VehiclePrices/Arabam            100.0
+VehiclePrices/Salcano           100.0
+PublicTransportation/Train      100.0
+PublicTransportation/Taxi       100.0
+FuelAndTariffs/EGO              100.0
+PublicTransportation/Ferry      100.0
+PublicTransportation/Boat       100.0
+FuelAndTariffs/TUHIM            100.0
+FuelAndTariffs/KGM              100.0
+FuelAndTariffs/IETT             100.0
+FuelAndTariffs/ESHOT            100.0
+PublicTransportation/Minibus    100.0
+VehiclePrices/Honda             100.0
+VehiclePrices/Renault           100.2
+VehiclePrices/Mondial           101.3
+VehiclePrices/Lastikcim         104.4
+VehiclePrices/Akakce            105.4
+=== done 07
+[08 08_Communication] days 2026-05-01 → 2026-11-19 (203), stores 17, comparisons 1063
+days with 0 stores: 1, with >=3 stores: 130
+index_branch final 105.39, index_equal final 112.08
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-05-01        100.00       100.00           NaN
+2026-06-01        101.68       102.50          1.68
+2026-07-01        103.46       104.31          1.76
+2026-08-01        105.64       106.50          2.11
+2026-09-01        104.89       105.53         -0.71
+2026-10-01        108.76       110.90          3.69
+2026-11-01        104.52       111.92         -3.90
+store final index:
+ VatanComputer        95.3
+Huawei               97.4
+Egemek              100.0
+GIBIRNet            100.0
+TurkNet             100.0
+Superonline         100.0
+Vodafone            100.2
+Turkcell            100.2
+TurkTelekom         100.3
+Xiaomi              100.8
+DR                  100.8
+Samsung             104.0
+Apple               104.0
+GSMIletisim         109.3
+Beymen              109.6
+PozitifTeknoloji    116.5
+Kablonet            124.4
+=== done 08
+[09 09_Recreation] days 2026-08-11 → 2026-11-19 (101), stores 29, comparisons 683
+days with 0 stores: 1, with >=3 stores: 38
+index_branch final 103.95, index_equal final 103.95
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-08-01        100.00       100.00           NaN
+2026-09-01        100.05       100.05          0.05
+2026-10-01        102.83       102.83          2.77
+2026-11-01        103.81       103.81          0.95
+store final index:
+ Decathlon                 95.5
+DR                        97.7
+SPX                       98.2
+ToyzzShop                 98.3
+Zuhal_Muzik               98.7
+Sportive                  99.5
+Biletinial                99.8
+TemizMama                100.0
+SporIstanbul             100.0
+Petchef                  100.0
+VetArt                   100.0
+IstanbulAkvaryum         100.0
+AnkaraVHO                100.0
+DugunBuketi              100.0
+ArnavutkoyBelediyesi     100.0
+IVHO                     100.0
+Petzzshop                100.0
+Grupanya                 100.1
+Kitapyurdu               100.2
+DugunCom                 100.3
+Kitapyurdu/Kitapyurdu    100.3
+Petlebi                  100.6
+Milli_Piyango            101.2
+HisarTurizm              101.4
+Diyanet                  101.6
+Jolly                    102.0
+MACFit                   102.2
+Nezih                    104.4
+Avansas                  106.6
+=== done 09
+[10 10_Education] days 2026-10-17 → 2026-11-20 (35), stores 12, comparisons 269
+days with 0 stores: 1, with >=3 stores: 33
+index_branch final 102.34, index_equal final 102.34
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-10-01        100.00       100.00           NaN
+2026-11-01        102.34       102.34          2.34
+store final index:
+ MajorChains_Primary            100.0
+OkulComTr_Lise                 100.0
+OkulComTr_Ortaokul             100.0
+OkulComTr_Preschool            100.0
+Open_Education                 100.0
+Preschool_Education            100.0
+Prestigious_HighSchools        100.0
+Primary_Education              100.0
+Private_Primary_School         100.0
+Private_University             100.0
+Top_Foundation_Universities    100.0
+Kolejo                         104.2
+=== done 10
+[11 11_Restaurants] days 2026-05-30 → 2026-11-20 (175), stores 22, comparisons 500
+days with 0 stores: 87, with >=3 stores: 88
+index_branch final 94.33, index_equal final 94.33
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-05-01        100.00       100.00           NaN
+2026-06-01        100.00       100.00          0.00
+2026-07-01        100.00       100.00          0.00
+2026-08-01        100.00       100.00          0.00
+2026-09-01         99.20        99.20         -0.80
+2026-10-01         95.87        95.87         -3.36
+2026-11-01         93.84        93.84         -2.12
+store final index:
+ TravelTourism/Hotels                                         77.9
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi      98.8
+Restaurants/Tavuk Dünyası                                   100.0
+Restaurants/Simit Sarayı                                    100.0
+Restaurants/Pizza Bulls                                     100.0
+Restaurants/Oses Çiğ Köfte                                  100.0
+Restaurants/Little Caesars                                  100.0
+Restaurants/Komagene                                        100.0
+Accommodations/Dormitories/Ankara Üniversitesi              100.0
+Restaurants/Aşkana Mantı                                    100.0
+Restaurants/Anzelha                                         100.0
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi    100.0
+Accommodations/Dormitories/Özyeğin Üniversitesi             100.0
+Accommodations/Dormitories/Bilkent Üniversitesi             100.0
+Restaurants/Domino's                                        100.0
+Restaurants/Köfteci Yusuf                                   100.0
+Restaurants/McDonald's                                      100.0
+Restaurants/Burger King                                     100.1
+Restaurants/Starbucks                                       100.2
+TravelTourism/HajjUmrah                                     101.7
+TravelTourism/HolidayPackages                               105.0
+Restaurants/Terra Pizza                                     109.3
+=== done 11
+[12 12_Insurance] days 2026-10-19 → 2026-11-20 (33), stores 11, comparisons 223
+days with 0 stores: 1, with >=3 stores: 31
+index_branch final 100.38, index_equal final 100.38
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-10-01         100.0        100.0           NaN
+2026-11-01         100.0        100.0           0.0
+store final index:
+ AnnualCreditCardFees/Akbank          100.0
+AnnualCreditCardFees/DenizBank       100.0
+HealthInsurance/TamamlayiciSaglik    100.0
+MoneyTransferFees/Akbank             100.0
+MoneyTransferFees/GarantiBBVA        100.0
+MoneyTransferFees/IsBank             100.0
+MoneyTransferFees/YapiKredi          100.0
+OtherBankingFees/DenizBank           100.0
+OtherBankingFees/GarantiBBVA         100.0
+EarthquakeInsurance/DASK             101.6
+AnnualCreditCardFees/GarantiBBVA     102.3
+=== done 12
+[13 13_Personal_Care] days 2026-04-21 → 2026-11-20 (214), stores 32, comparisons 1845
+days with 0 stores: 1, with >=3 stores: 141
+index_branch final 94.27, index_equal final 84.78
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-04-01        100.00       100.00           NaN
+2026-05-01        101.85       102.61          1.85
+2026-06-01        103.62       103.95          1.73
+2026-07-01        105.29       106.18          1.61
+2026-08-01         80.50        81.18        -23.54
+2026-09-01         77.77        79.65         -3.40
+2026-10-01         78.64        81.63          1.13
+2026-11-01         93.62        85.42         19.04
+store final index:
+ Jewelry/Gold                    88.6
+Jewelry/Altinbas                89.1
+Jewelry/SaatVeSaat              91.2
+Cosmetics/M&S                   94.0
+Cosmetics/Kozmela               95.6
+Cosmetics/Dermoeczanem          96.9
+Hairdresser/KolayRandevu        97.8
+Cosmetics/Eveshop               99.4
+PersonalEffects/CivilBaby       99.4
+Cosmetics/Flormar               99.6
+Daycare/Daycare                100.0
+Hairdresser/KuaforlerOdasi     100.0
+Services/AutoExpertise         100.0
+Services/Dynobil               100.0
+Services/IstanbulBarosu        100.0
+PersonalEffects/AtasunOptik    100.0
+PersonalEffects/Bagmori        100.0
+Services/Notary                100.0
+Daycare/KreslerCom             100.0
+Services/Legal                 100.0
+Hairdresser/BerberlerOdasi     100.0
+Cosmetics/LOccitane            100.2
+Cosmetics/BeymenBeauty         100.4
+PersonalEffects/Derimod        101.2
+Cosmetics/Boyner               102.4
+Cosmetics/Watsons              102.6
+Cosmetics/Pazarium             103.5
+Cosmetics/Gratis               104.8
+Cosmetics/Rossmann             105.4
+Cosmetics/GoldenRose           108.2
+Cosmetics/Avon                 109.3
+Cosmetics/Dermomarket          112.2
+=== done 13

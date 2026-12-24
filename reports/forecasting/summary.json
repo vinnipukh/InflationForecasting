@@ -1,0 +1,90 @@
+{
+  "n_days": 271,
+  "n_valid": 200,
+  "n_masked": 71,
+  "start": "2026-02-21",
+  "end": "2026-11-18",
+  "acf_lag7_segB": 0.34418904348216045,
+  "acf_band": 0.2113522354787393,
+  "arima": {
+    "order": [
+      2,
+      0,
+      2
+    ],
+    "seasonal_P7": 0,
+    "aic": 263.18584452534407,
+    "bic": 284.7985574506223,
+    "criterion": "BIC",
+    "aic_choice": [
+      2,
+      0,
+      2
+    ],
+    "aic_choice_P7": 0,
+    "aic_choice_roots": {
+      "ar_roots_abs": [
+        1.0,
+        1.0
+      ],
+      "ma_roots_abs": [
+        1.0,
+        1.0
+      ]
+    },
+    "ljungbox_min_p": 0.43523725689897375
+  },
+  "garch": {
+    "best_segB": "GARCH(1,1)-normal",
+    "arch_lm_p_segB": 0.9991339507274628,
+    "arch_lm_p_segA": 0.847508932199193,
+    "sigma_arima_daily": 0.4470700019194713,
+    "vol_fc_day1": 0.2113636806815685,
+    "vol_fc_day30": 0.20570192142833074,
+    "last_cond_vol": 0.21156197168354227
+  },
+  "var": {
+    "stores": [
+      "A101",
+      "Migros",
+      "Macrocenter",
+      "Gurmar"
+    ],
+    "nobs": 85,
+    "window": [
+      "2026-08-12",
+      "2026-11-04"
+    ],
+    "selected": {
+      "aic": 4,
+      "bic": 0,
+      "hqic": 0,
+      "fpe": 4
+    },
+    "p_used": 4,
+    "p_bic": 0,
+    "weights": {
+      "A101": 0.8711,
+      "Migros": 0.1002,
+      "Macrocenter": 0.0055,
+      "Gurmar": 0.0232
+    },
+    "var_30d_cum_pct": 1.8018798036800705,
+    "varma_30d_cum_pct": 1.5041218565199619,
+    "stable": true
+  },
+  "forecast": {
+    "last_index": 108.64438,
+    "cum_7d_pct": 0.10107571225133061,
+    "cum_30d_pct": 0.0005040737190542544,
+    "cum_30d_lo95": -4.505510142469282,
+    "cum_30d_hi95": 4.631875070258884,
+    "cum_30d_lo95_garch": -2.1490974324744228,
+    "cum_30d_hi95_garch": 2.1973283087191486,
+    "nov_mom_pct": {
+      "mean": -2.938069044122016,
+      "lo95": -5.967337798742678,
+      "hi95": 0.1489486208582358
+    }
+  }
+}

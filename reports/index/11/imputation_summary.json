@@ -1,0 +1,29 @@
+{
+  "division": "11",
+  "folder": "11_Restaurants",
+  "draws": 20,
+  "seed": 20261120,
+  "first_day": "2026-05-30",
+  "last_day": "2026-11-20",
+  "fill_from": "2026-03-01",
+  "days": 265,
+  "days_lt3_stores_observed": 177,
+  "days_lt3_stores_after_imputation": 0,
+  "days_aggregate_fill": 104,
+  "days_with_backcast": 265,
+  "audit_stores_daily": 32,
+  "audit_stores_in_index": 32,
+  "audit_stores_not_in_index": [],
+  "stores_in_index_not_in_audit": [
+    "RestaurantMealPricesVenueHallRentalFees",
+    "Restaurants/Little Caesars",
+    "TravelTourism/HajjUmrah",
+    "TravelTourism/HolidayPackages",
+    "TravelTourism/Hotels"
+  ],
+  "mean_imputed_weight_share": 0.9420786334785118,
+  "mean_backcast_weight_share": 0.9137296024479621,
+  "confidence": "low",
+  "cum_change_pct_obs": -5.672618999999997,
+  "cum_change_pct_imputed_mean": 9.484294522998567
+}

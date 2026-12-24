@@ -1,0 +1,708 @@
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:405: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  group_ret.setdefault(g, pd.DataFrame(index=days, dtype=float))[store] = gr
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/build_index.py:401: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  store_ret[store] = r
+[01 01_Food] days 2026-02-20 → 2026-12-17 (301), stores 26, comparisons 2786
+days with 0 stores: 1, with >=3 stores: 229
+index_branch final 111.55, index_equal final 118.85
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-02-01        100.00       100.00           NaN
+2026-03-01        100.89       101.49          0.89
+2026-04-01        102.33       102.95          1.44
+2026-05-01        102.46       104.53          0.13
+2026-06-01        103.85       106.80          1.36
+2026-07-01        102.78       107.32         -1.04
+2026-08-01        107.56       112.31          4.65
+2026-09-01        107.83       112.79          0.25
+2026-10-01        109.98       114.10          2.00
+2026-11-01        112.10       116.27          1.93
+2026-12-01        109.54       117.22         -2.29
+store final index:
+ Tarım Kredi Kooperatif     89.0
+Onur                       98.6
+sok_market                100.8
+Getir                     101.0
+HappyCenter               101.1
+Cagri                     102.1
+SozSanal                  103.0
+Hakmar                    104.0
+BizimMarket               104.1
+Sariyer                   104.3
+sehzade                   105.3
+Basdas                    105.6
+Pazarama                  105.6
+Kim                       105.6
+Baskent                   107.7
+CarrefourSA               107.8
+A101                      109.0
+Ideal                     109.8
+Kale                      110.1
+Mopas                     110.3
+Arden                     113.1
+Hapeloglu                 114.6
+Macrocenter               115.3
+Gurmar                    116.6
+Marketzade                118.1
+Migros                    119.2
+[02 02_Alcohol_Tobacco] days 2026-10-15 → 2026-12-16 (63), stores 16, comparisons 906
+days with 0 stores: 1, with >=3 stores: 61
+index_branch final 101.71, index_equal final 101.71
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-10-01        100.00       100.00           NaN
+2026-11-01        100.03       100.03          0.03
+2026-12-01        100.73       100.73          0.70
+store final index:
+ AydinHavadisleri    100.0
+EnUcuzFiyatlari     100.0
+KarekodMetro        100.0
+KarekodMigros       100.0
+MilliGazete         100.0
+RizeTakip           100.0
+WOWTURKEY           100.0
+IyiSarap            100.3
+TekelList           100.7
+AlkolFiyatlari      100.7
+HaberGazetesi       101.0
+KarekodSigara       101.7
+BirGun              102.1
+AntalyaHurses       103.6
+PiyasaDetay         107.1
+Butikicki           110.0
+[03 03_Clothing] days 2026-03-04 → 2026-12-17 (289), stores 24, comparisons 2629
+days with 0 stores: 1, with >=3 stores: 217
+index_branch final 121.63, index_equal final 116.35
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-03-01        100.00       100.00           NaN
+2026-04-01        104.68       110.09          4.68
+2026-05-01        108.98       113.86          4.11
+2026-06-01        105.40       111.66         -3.29
+2026-07-01         89.23        96.09        -15.34
+2026-08-01         87.65        94.39         -1.77
+2026-09-01         94.48       103.40          7.79
+2026-10-01        107.55       114.34         13.84
+2026-11-01        123.06       117.65         14.42
+2026-12-01        121.89       116.72         -0.96
+store final index:
+ Altınyıldız         76.4
+Defacto             82.6
+Avva                84.5
+Vakko               98.1
+Temiz              100.0
+DryCleanExpress    100.0
+TerzilerOdasi      100.0
+DryCenter          100.0
+Pazarama           100.6
+Civil              102.3
+PullandBear        103.8
+H&M                105.1
+Zara               106.9
+Lufian             107.7
+Stradivarius       107.8
+Colins             112.1
+addax              117.4
+Koton              118.6
+LCWaikiki          118.7
+Loft               128.5
+Bershka            136.2
+beymenclub         139.8
+Mudo               146.7
+adL                175.2
+[04 04_Housing] days 2025-01-01 → 2026-12-17 (716), stores 127, comparisons 7591
+days with 0 stores: 1, with >=3 stores: 714
+index_branch final 160.10, index_equal final 160.10
+            index_branch  index_equal  mom_branch_%
+date                                               
+2025-01-01        100.00       100.00           NaN
+2025-02-01        102.37       102.37          2.37
+2025-03-01        103.46       103.46          1.06
+2025-04-01        104.00       104.00          0.52
+2025-05-01        112.07       112.07          7.76
+2025-06-01        112.07       112.07          0.00
+2025-07-01        119.97       119.97          7.05
+2025-08-01        122.17       122.17          1.83
+2025-09-01        122.17       122.17          0.00
+2025-10-01        126.12       126.12          3.23
+2025-11-01        129.13       129.13          2.39
+2025-12-01        131.42       131.42          1.77
+2026-01-01        134.54       134.54          2.37
+2026-02-01        136.37       136.37          1.36
+2026-03-01        139.33       139.33          2.17
+2026-04-01        140.49       140.49          0.83
+2026-05-01        144.94       144.94          3.17
+2026-06-01        150.50       150.50          3.84
+2026-07-01        153.14       153.14          1.75
+2026-08-01        152.82       152.82         -0.21
+2026-09-01        153.96       153.96          0.75
+2026-10-01        160.07       160.07          3.96
+2026-11-01        158.81       158.81         -0.78
+2026-12-01        159.21       159.21          0.25
+store final index:
+ Hepsiemlak/Zonguldak                                     89.1
+Hepsiemlak/Çanakkale                                     89.9
+Hepsiemlak/Bayburt                                       90.3
+Hepsiemlak/Sakarya                                       92.1
+Sahibinden/Kayseri                                       93.1
+Hepsiemlak/Bilecik                                       94.0
+Hepsiemlak/Eskişehir                                     95.0
+Hepsiemlak/Balıkesir                                     95.1
+Hepsiemlak/Bolu                                          95.3
+Sahibinden/MuglaDenizliAydin/Aydin                       95.5
+Hepsiemlak/Denizli                                       95.6
+Hepsiemlak/Malatya                                       95.7
+Hepsiemlak/Bursa                                         95.9
+Hepsiemlak/Aksaray                                       96.2
+Sahibinden/Kırşehir                                      96.4
+Hepsiemlak/Kahramanmaraş                                 96.4
+Hepsiemlak/Uşak                                          96.6
+Hepsiemlak/Batman                                        96.6
+Hepsiemlak/Edirne                                        97.1
+Hepsiemlak/Hatay                                         97.1
+Hepsiemlak/Tekirdağ                                      97.2
+Hepsiemlak/Adıyaman                                      97.2
+Hepsiemlak/Muğla                                         97.3
+Sahibinden/Çorum                                         97.4
+Hepsiemlak/Sivas                                         97.4
+Hepsiemlak/Tokat                                         97.6
+Hepsiemlak/Kütahya                                       97.7
+Hepsiemlak                                               97.8
+Hepsiemlak/Kocaeli                                       97.9
+Hepsiemlak/Sinop                                         97.9
+Hepsiemlak/Van                                           97.9
+Hepsiemlak/İstanbul                                      98.1
+Hepsiemlak/Kastamonu                                     98.1
+Hepsiemlak/Giresun                                       98.1
+Hepsiemlak/Manisa                                        98.2
+Hepsiemlak/Afyonkarahisar                                98.2
+Hepsiemlak/Antalya                                       98.3
+Hepsiemlak/Ankara                                        98.4
+Sahibinden/Kütahya                                       98.4
+Hepsiemlak/Erzurum                                       98.5
+Emlakjet                                                 98.5
+Hepsiemlak/Kırşehir                                      98.6
+Hepsiemlak/Isparta                                       98.7
+Hepsiemlak/İzmir                                         98.8
+Hepsiemlak/Şanlıurfa                                     98.8
+Hepsiemlak/Çorum                                         98.8
+Sahibinden/Bilecik                                       98.8
+Hepsiemlak/Düzce                                         98.8
+Sahibinden/Duzce_Kocaeli_Sakarya/Duzce                   98.8
+Hepsiemlak/Samsun                                        98.9
+Hepsiemlak/Nevşehir                                      98.9
+Hepsiemlak/Konya                                         98.9
+Sahibinden/Samsun                                        98.9
+Hepsiemlak/Ordu                                          99.0
+Hepsiemlak/Kilis                                         99.0
+Hepsiemlak/Mersin                                        99.3
+Hepsiemlak/Yalova                                        99.3
+Hepsiemlak/Gaziantep                                     99.3
+Hepsiemlak/Osmaniye                                      99.5
+Hepsiemlak/Rize                                          99.6
+Hepsiemlak/Kars                                          99.6
+Hepsiemlak/Amasya                                        99.6
+Sahibinden/Eskisehir_Bolu_Bartın_Zonguldak/Bolu          99.7
+Hepsiemlak/Karabük                                       99.7
+Sahibinden/Eskisehir_Bolu_Bartın_Zonguldak/Bartın        99.7
+Hepsiemlak/Elazığ                                        99.7
+Hepsiemlak/Iğdır                                         99.7
+Sahibinden/Ordu                                          99.9
+Sahibinden/Siirt                                         99.9
+Hepsiemlak/Kayseri                                       99.9
+Mogaz                                                   100.0
+Sahibinden/ErzurumErzincanBayburt/Erzincan              100.0
+Sahibinden/Çankırı                                      100.1
+Sahibinden/MuglaDenizliAydin/Denizli                    100.1
+Sahibinden/Eskisehir_Bolu_Bartın_Zonguldak/Eskişehir    100.1
+Sahibinden/Sinop                                        100.2
+Hepsiemlak/Karaman                                      100.3
+Hepsiemlak/Niğde                                        100.4
+Hepsiemlak/Trabzon                                      100.5
+Hepsiemlak/Burdur                                       100.5
+Hepsiemlak/Bartın                                       100.6
+Hepsiemlak/Diyarbakır                                   100.6
+Sahibinden/Duzce_Kocaeli_Sakarya/Sakarya                100.6
+Hepsiemlak/Erzincan                                     100.8
+Pazarama                                                100.8
+Sahibinden/Eskisehir_Bolu_Bartın_Zonguldak/Zonguldak    100.9
+Hepsiemlak/Adana                                        101.0
+Hepsiemlak/Yozgat                                       101.1
+Hepsiemlak/Artvin                                       101.2
+Sahibinden/Bursa                                        101.2
+Sahibinden/Sivas                                        101.6
+Sahibinden/Kırıkkale                                    101.7
+Sahibinden/Yalova                                       101.7
+Sahibinden/Ardahan                                      101.8
+Sahibinden/Giresun                                      102.0
+Hepsiemlak/Mardin                                       102.1
+Yakgelsin                                               102.1
+Odunal                                                  102.6
+Hepsiemlak/Kırıkkale                                    102.6
+Sahibinden/MuglaDenizliAydin/Mugla                      102.6
+Hepsiemlak/Aydın                                        102.7
+Hepsiemlak/Bitlis                                       103.1
+Izmirgaz                                                103.1
+Hepsiemlak/Kırklareli                                   104.3
+Sahibinden/Mersin                                       104.5
+Sahibinden/Burdur                                       104.9
+Hepsiemlak/Ağrı                                         105.0
+Sahibinden/Iğdır                                        105.1
+Sahibinden/Izmir                                        105.4
+Sahibinden/Ankara                                       105.4
+Sahibinden/Kastamonu                                    105.7
+Sahibinden/Şırnak                                       106.4
+Sahibinden/Adana                                        106.5
+Sahibinden/Isparta                                      106.5
+Sahibinden/IstanbulAvrupa                               106.6
+Sahibinden/Tokat                                        106.8
+Sahibinden/Ağrı                                         107.2
+Sahibinden/ErzurumErzincanBayburt/Erzurum               107.8
+Ipragaz                                                 108.3
+Sahibinden/Batman                                       109.7
+Milangaz                                                110.3
+Sahibinden/VanBitlisMusHakkari                          111.4
+Sahibinden/Duzce_Kocaeli_Sakarya/Kocaeli                119.6
+EPDK                                                    156.1
+Armut                                                   158.8
+Aygaz                                                   210.6
+TKI                                                     223.4
+[05 05_Furnishings] days 2026-03-10 → 2026-12-17 (283), stores 33, comparisons 3739
+days with 0 stores: 1, with >=3 stores: 218
+index_branch final 108.90, index_equal final 105.78
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-03-01        100.00       100.00           NaN
+2026-04-01        101.26       101.28          1.26
+2026-05-01        103.37       103.37          2.09
+2026-06-01        103.30       103.36         -0.07
+2026-07-01        103.39       110.63          0.08
+2026-08-01        103.43        97.19          0.04
+2026-09-01        104.18       105.51          0.73
+2026-10-01        107.02       106.19          2.72
+2026-11-01        108.32       105.36          1.21
+2026-12-01        108.39       105.56          0.06
+store final index:
+ HomeGoods/LCW Home                              81.7
+HomeGoods/MadameCoco                            86.0
+ConstructionSuppliesMarkets/Koctas              92.3
+HomeGoods/Chakra                                92.9
+Getir                                           97.6
+HomeGoods/Bellona                               97.9
+HomeGoods/Vivense                               98.5
+ConstructionSuppliesMarkets/Nalburtek           98.8
+HomeGoods/Armut                                 99.0
+HomeGoods/MediaMarkt                            99.8
+ConstructionSuppliesMarkets/Yapıyoz             99.9
+Pazarama                                       100.1
+ConstructionSuppliesMarkets/HanCivata          100.4
+ConstructionSuppliesMarkets/LoyaMakina         100.8
+HomeGoods/Vestel                               101.5
+ConstructionSuppliesMarkets/Nalburdayim        101.7
+HomeGoods/Tchibo                               101.8
+HomeGoods/Karaca                               101.9
+HomeGoods/jysk                                 102.4
+ConstructionSuppliesMarkets/Hausmart           102.6
+ConstructionSuppliesMarkets/Nalburcuk          103.0
+HomeGoods/Ikea                                 103.8
+ConstructionSuppliesMarkets/Ereyon             106.0
+ConstructionSuppliesMarkets/TasciYapiMarket    106.4
+ConstructionSuppliesMarkets/Nalburadam         107.1
+ConstructionSuppliesMarkets/AfeksYapiMarket    107.8
+ConstructionSuppliesMarkets/Bauhaus            107.8
+HomeGoods/EnglishHome                          109.6
+HomeGoods/OnlineKombi                          111.2
+HomeGoods/Istikbal                             113.1
+ConstructionSuppliesMarkets/SanatYapiOnline    114.4
+ConstructionSuppliesMarkets/yapimaks           115.7
+ConstructionSuppliesMarkets/FiltasYapi         118.8
+[06 06_Health] days 2026-05-29 → 2026-12-17 (203), stores 23, comparisons 1044
+days with 0 stores: 137, with >=3 stores: 62
+index_branch final 104.73, index_equal final 104.73
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-05-01        100.00       100.00           NaN
+2026-06-01        100.00       100.00          0.00
+2026-07-01        100.00       100.00          0.00
+2026-08-01        100.00       100.00          0.00
+2026-09-01        100.00       100.00          0.00
+2026-10-01        100.00       100.00          0.00
+2026-11-01        100.04       100.04          0.04
+2026-12-01        102.35       102.35          2.31
+store final index:
+ Medikalcim                       99.7
+Selcukecza                       99.9
+AduHastanesi                    100.0
+Physical_Therapy                100.0
+Kav_Ttb                         100.0
+SgkKatilimPayi                  100.0
+KSHFT                           100.0
+IstanbulLaboratuvarlari         100.0
+ido_org                         100.0
+Fizyoterapistimiz               100.0
+Diagnostic&Surgical Services    100.0
+Dentist                         100.0
+AntalyaDisKlinik                100.0
+Getir                           100.1
+LensOptik                       100.4
+LensOptikal                     100.8
+Baymedikal                      104.2
+Lensci                          105.8
+Armut                           107.1
+GozumOptik                      108.3
+LensMarket                      109.9
+Poylin                          110.6
+KasTipMerkezi                   126.5
+[07 07_Transport] days 2026-05-31 → 2026-12-17 (201), stores 26, comparisons 1300
+days with 0 stores: 68, with >=3 stores: 118
+index_branch final 104.10, index_equal final 104.10
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-05-01        100.00       100.00           NaN
+2026-06-01        100.00       100.00          0.00
+2026-07-01        100.00       100.00          0.00
+2026-08-01        100.00       100.00          0.00
+2026-09-01        101.59       101.59          1.58
+2026-10-01        101.92       101.92          0.33
+2026-11-01        102.72       102.72          0.78
+2026-12-01        104.08       104.08          1.32
+store final index:
+ PublicTransportation/Flights/EnuygunDomestic     97.6
+VehiclePrices/Decathlon                          98.3
+FuelAndTariffs/EGO                              100.0
+VehiclePrices/Hyundai                           100.0
+VehiclePrices/Euromaster                        100.0
+VehiclePrices/Arabam                            100.0
+PublicTransportation/Taxi                       100.0
+VehiclePrices/Salcano                           100.0
+PublicTransportation/Boat                       100.0
+PublicTransportation/Minibus                    100.0
+FuelAndTariffs/TUHIM                            100.0
+FuelAndTariffs/KGM                              100.0
+FuelAndTariffs/IETT                             100.0
+FuelAndTariffs/ESHOT                            100.0
+PublicTransportation/Train                      100.0
+VehiclePrices/Renault                           100.2
+VehiclePrices/Toyota                            100.4
+Pazarama                                        100.5
+FuelAndTariffs/PetrolOfisi                      100.6
+FuelAndTariffs/Opet                             100.7
+VehiclePrices/Honda                             100.9
+PublicTransportation/Ferry                      101.6
+VehiclePrices/Mondial                           104.7
+VehiclePrices/Lastikcim                         106.7
+VehiclePrices/Akakce                            110.1
+FuelAndTariffs/EPDKLPG                          113.2
+[08 08_Communication] days 2026-05-01 → 2026-12-17 (231), stores 18, comparisons 1430
+days with 0 stores: 1, with >=3 stores: 152
+index_branch final 102.46, index_equal final 111.29
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-05-01        100.00       100.00           NaN
+2026-06-01        101.84       102.55          1.84
+2026-07-01        102.77       103.49          0.92
+2026-08-01        104.97       105.71          2.14
+2026-09-01        104.06       104.71         -0.87
+2026-10-01        107.92       110.05          3.70
+2026-11-01        103.70       111.06         -3.91
+2026-12-01        106.98       112.15          3.16
+store final index:
+ Huawei               77.6
+VatanComputer        95.1
+Egemek              100.0
+GIBIRNet            100.0
+TurkNet             100.0
+Superonline         100.1
+TurkTelekom         100.5
+Pazarama            100.5
+DR                  102.3
+Turkcell            103.3
+Vodafone            103.4
+Apple               104.0
+Xiaomi              104.4
+Samsung             108.4
+Beymen              111.5
+PozitifTeknoloji    112.7
+GSMIletisim         114.7
+Kablonet            124.4
+[09 09_Recreation] days 2026-08-11 → 2026-12-17 (129), stores 31, comparisons 1310
+days with 0 stores: 1, with >=3 stores: 60
+index_branch final 105.95, index_equal final 105.95
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-08-01        100.00       100.00           NaN
+2026-09-01        100.05       100.05          0.05
+2026-10-01        102.83       102.83          2.77
+2026-11-01        103.81       103.81          0.95
+2026-12-01        104.73       104.73          0.89
+store final index:
+ DR                        97.9
+Sportive                  98.8
+Zuhal_Muzik               98.9
+SPX                       99.2
+Decathlon                 99.3
+Getir                     99.6
+Petchef                   99.7
+ToyzzShop                 99.8
+TemizMama                100.0
+SporIstanbul             100.0
+VetArt                   100.0
+IstanbulAkvaryum         100.0
+AnkaraVHO                100.0
+ArnavutkoyBelediyesi     100.0
+DugunBuketi              100.0
+IVHO                     100.0
+Grupanya                 100.2
+Petzzshop                100.2
+Kitapyurdu/Kitapyurdu    100.3
+Kitapyurdu               100.4
+Pazarama                 100.6
+DugunCom                 101.0
+Milli_Piyango            101.2
+MACFit                   102.2
+HisarTurizm              102.6
+Diyanet                  102.9
+Jolly                    103.0
+Nezih                    105.8
+Petlebi                  107.5
+Avansas                  110.6
+Biletinial               112.1
+[10 10_Education] days 2026-10-17 → 2026-12-17 (62), stores 12, comparisons 565
+days with 0 stores: 1, with >=3 stores: 60
+index_branch final 102.34, index_equal final 102.34
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-10-01        100.00       100.00           NaN
+2026-11-01        102.34       102.34          2.34
+2026-12-01        102.34       102.34          0.00
+store final index:
+ MajorChains_Primary            100.0
+OkulComTr_Lise                 100.0
+OkulComTr_Ortaokul             100.0
+OkulComTr_Preschool            100.0
+Open_Education                 100.0
+Preschool_Education            100.0
+Prestigious_HighSchools        100.0
+Primary_Education              100.0
+Private_Primary_School         100.0
+Private_University             100.0
+Top_Foundation_Universities    100.0
+Kolejo                         104.2
+[11 11_Restaurants] days 2026-05-30 → 2026-12-17 (202), stores 50, comparisons 1586
+days with 0 stores: 86, with >=3 stores: 115
+index_branch final 95.54, index_equal final 95.54
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-05-01        100.00       100.00           NaN
+2026-06-01        100.00       100.00          0.00
+2026-07-01        100.00       100.00          0.00
+2026-08-01        100.00       100.00          0.00
+2026-09-01         99.20        99.20         -0.80
+2026-10-01         95.87        95.87         -3.36
+2026-11-01         94.93        94.93         -0.97
+2026-12-01         97.49        97.49          2.70
+store final index:
+ TravelTourism/Hotels                                                         77.9
+Accommodations/Hotels/Enuygun/Antalya                                        91.2
+Accommodations/Hotels/Enuygun/Istanbul                                       96.1
+Accommodations/Dormitories/İstanbul Teknik Üniversitesi                      98.8
+Food and beverage/Restaurants and cafés/Full service/Ayran                   99.4
+Accommodation/Accommodation/Dormitories/Public dormitory                     99.5
+Accommodations/Hotels/Enuygun/Izmir                                          99.6
+Food and beverage/Restaurants and cafés/Limited service/Hamburger           100.0
+Food and beverage/Restaurants and cafés/Limited service/Çiğ köfte           100.0
+Restaurants/Anzelha                                                         100.0
+Restaurants/Aşkana Mantı                                                    100.0
+Restaurants/Komagene                                                        100.0
+Food and beverage/Restaurants and cafés/Full service/Soups                  100.0
+Restaurants/Köfteci Yusuf                                                   100.0
+Restaurants/Little Caesars                                                  100.0
+Restaurants/Oses Çiğ Köfte                                                  100.0
+Restaurants/Pizza Bulls                                                     100.0
+Restaurants/Publin                                                          100.0
+Restaurants/Simit Sarayı                                                    100.0
+Restaurants/Domino's                                                        100.0
+Food and beverage/Restaurants and cafés/Full service/Pide                   100.0
+Accommodation/Accommodation/Dormitories/Private dormitory                   100.0
+Accommodations/Dormitories/Ankara Üniversitesi                              100.0
+Accommodations/Dormitories/Özyeğin Üniversitesi                             100.0
+Accommodations/Dormitories/İstanbul Beykent Üniversitesi                    100.0
+Food and beverage/Restaurants and cafés/Full service/Hot beverages          100.0
+Restaurants/Tavuk Dünyası                                                   100.1
+Food and beverage/Restaurants and cafés/Full service/Kebabs                 100.1
+Food and beverage/Restaurants and cafés/Full service/Desserts               100.1
+Food and beverage/Restaurants and cafés/Limited service/Pizza               100.2
+Food and beverage/Restaurants and cafés/Full service/Cold beverages         100.2
+Restaurants/Starbucks                                                       100.2
+Restaurants/Burger King                                                     100.2
+Food and beverage/Restaurants and cafés/Full service/Hot meals              100.3
+Food and beverage/Restaurants and cafés/Full service/Alcoholic beverages    100.3
+Food and beverage/Restaurants and cafés/Full service/Breakfast              100.6
+Food and beverage/Restaurants and cafés/Full service/Sandwiches             100.8
+Accommodations/Hotels/Enuygun/Gaziantep                                     100.9
+Accommodations/Hotels/Enuygun/Trabzon                                       101.3
+TravelTourism/HajjUmrah                                                     101.7
+Pazarama                                                                    102.6
+Restaurants/McDonald's                                                      103.5
+Accommodations/Hotels/Enuygun/Bursa                                         103.6
+TravelTourism/HolidayPackages                                               105.0
+Accommodations/Dormitories/Bilkent Üniversitesi                             106.5
+Accommodations/Hotels/Enuygun/Ankara                                        106.6
+Accommodations/Hotels/Enuygun/Konya                                         107.4
+Restaurants/Terra Pizza                                                     109.9
+Accommodations/Hotels/Enuygun/Diyarbakir                                    110.0
+Accommodations/Hotels/Enuygun/Erzurum                                       122.4
+[12 12_Insurance] days 2026-10-19 → 2026-12-17 (60), stores 13, comparisons 526
+days with 0 stores: 1, with >=3 stores: 58
+index_branch final 100.42, index_equal final 100.42
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-10-01        100.00       100.00           NaN
+2026-11-01        100.00       100.00          0.00
+2026-12-01        100.32       100.32          0.32
+store final index:
+ AnnualCreditCardFees/Akbank          100.0
+AnnualCreditCardFees/DenizBank       100.0
+HealthInsurance/TamamlayiciSaglik    100.0
+MoneyTransferFees/Akbank             100.0
+MoneyTransferFees/DenizBank          100.0
+MoneyTransferFees/GarantiBBVA        100.0
+MoneyTransferFees/IsBank             100.0
+MoneyTransferFees/YapiKredi          100.0
+OtherBankingFees/Akbank              100.0
+OtherBankingFees/DenizBank           100.0
+OtherBankingFees/GarantiBBVA         100.0
+AnnualCreditCardFees/GarantiBBVA     102.3
+EarthquakeInsurance/DASK             103.0
+[13 13_Personal_Care] days 2026-04-21 → 2026-12-17 (241), stores 35, comparisons 2770
+days with 0 stores: 1, with >=3 stores: 168
+index_branch final 97.83, index_equal final 86.19
+            index_branch  index_equal  mom_branch_%
+date                                               
+2026-04-01        100.00       100.00           NaN
+2026-05-01        101.94       102.76          1.94
+2026-06-01        103.87       104.41          1.89
+2026-07-01        105.55       106.65          1.62
+2026-08-01         80.02        80.85        -24.19
+2026-09-01         77.32        79.31         -3.37
+2026-10-01         78.16        81.23          1.08
+2026-11-01         93.50        85.18         19.63
+2026-12-01         96.41        84.84          3.10
+store final index:
+ Jewelry/Gold                    92.4
+Jewelry/Altinbas                94.6
+Cosmetics/Flormar               96.0
+Cosmetics/Kozmela               97.6
+Jewelry/SaatVeSaat              98.3
+Cosmetics/M&S                   98.3
+Cosmetics/Eveshop               99.6
+Cosmetics/LOccitane             99.7
+Services/ValuablePapers        100.0
+Hairdresser/KuaforlerOdasi     100.0
+Hairdresser/BerberlerOdasi     100.0
+Services/Notary                100.0
+Daycare/KreslerCom             100.0
+Daycare/Daycare                100.0
+Services/AutoExpertise         100.0
+Services/Dynobil               100.0
+Services/IstanbulBarosu        100.0
+Services/Legal                 100.0
+PersonalEffects/Bagmori        100.0
+Hairdresser/KolayRandevu       100.4
+Pazarama                       100.5
+Cosmetics/BeymenBeauty         101.0
+Cosmetics/Dermoeczanem         101.1
+PersonalEffects/Derimod        101.7
+Cosmetics/Boyner               102.7
+Cosmetics/Watsons              102.8
+Cosmetics/Pazarium             103.7
+Getir                          103.9
+Cosmetics/Rossmann             105.7
+PersonalEffects/AtasunOptik    106.8
+Cosmetics/GoldenRose           108.1
+Cosmetics/Avon                 111.0
+PersonalEffects/CivilBaby      111.1
+Cosmetics/Gratis               116.2
+Cosmetics/Dermomarket          116.4

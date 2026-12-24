@@ -1,0 +1,49 @@
+variant,h,model,RMSE,MAE,n,RMSE_vs_RW
+all,1,ARIMA,0.2730,0.2030,45,1.0029
+all,1,Drift (30-day mean),0.2869,0.1968,45,1.0538
+all,1,Historical mean,0.2723,0.1860,45,1.0001
+all,1,Random walk (no change),0.2722,0.1937,45,1.0000
+all,7,ARIMA,1.0386,0.7860,42,1.0768
+all,7,Drift (30-day mean),1.1203,0.8520,42,1.1614
+all,7,Historical mean,0.9731,0.7238,42,1.0088
+all,7,Random walk (no change),0.9646,0.7490,42,1.0000
+all,30,ARIMA,2.4755,2.1114,30,1.1754
+all,30,Drift (30-day mean),3.0954,2.4342,30,1.4697
+all,30,Historical mean,2.5040,2.1489,30,1.1889
+all,30,Random walk (no change),2.1062,1.9064,30,1.0000
+fresh,1,ARIMA,0.5698,0.4502,45,0.8503
+fresh,1,Drift (30-day mean),0.6800,0.4269,45,1.0148
+fresh,1,Historical mean,0.6734,0.4304,45,1.0049
+fresh,1,Random walk (no change),0.6701,0.4340,45,1.0000
+fresh,7,ARIMA,1.0105,0.8284,42,1.0359
+fresh,7,Drift (30-day mean),1.1367,0.9601,42,1.1653
+fresh,7,Historical mean,0.9550,0.8235,42,0.9791
+fresh,7,Random walk (no change),0.9755,0.7732,42,1.0000
+fresh,30,ARIMA,2.9848,2.4764,30,1.2708
+fresh,30,Drift (30-day mean),3.6727,3.0425,30,1.5637
+fresh,30,Historical mean,2.7088,2.3193,30,1.1533
+fresh,30,Random walk (no change),2.3488,1.8698,30,1.0000
+fresh_strict,1,ARIMA,0.6644,0.5261,45,0.8402
+fresh_strict,1,Drift (30-day mean),0.8022,0.5134,45,1.0145
+fresh_strict,1,Historical mean,0.7963,0.5174,45,1.0071
+fresh_strict,1,Random walk (no change),0.7907,0.5188,45,1.0000
+fresh_strict,7,ARIMA,1.1246,0.9206,42,1.0674
+fresh_strict,7,Drift (30-day mean),1.2663,1.0654,42,1.2019
+fresh_strict,7,Historical mean,1.0644,0.9129,42,1.0102
+fresh_strict,7,Random walk (no change),1.0536,0.8273,42,1.0000
+fresh_strict,30,ARIMA,3.3105,2.7644,30,1.2737
+fresh_strict,30,Drift (30-day mean),4.0633,3.3984,30,1.5634
+fresh_strict,30,Historical mean,3.0199,2.6064,30,1.1619
+fresh_strict,30,Random walk (no change),2.5990,2.0876,30,1.0000
+shelf,1,ARIMA,0.1504,0.1033,45,0.9612
+shelf,1,Drift (30-day mean),0.1546,0.1108,45,0.9878
+shelf,1,Historical mean,0.1585,0.1056,45,1.0130
+shelf,1,Random walk (no change),0.1565,0.1074,45,1.0000
+shelf,7,ARIMA,0.7746,0.5307,42,1.0345
+shelf,7,Drift (30-day mean),0.7865,0.6099,42,1.0503
+shelf,7,Historical mean,0.7729,0.5361,42,1.0322
+shelf,7,Random walk (no change),0.7488,0.5783,42,1.0000
+shelf,30,ARIMA,2.2053,1.8252,30,1.1888
+shelf,30,Drift (30-day mean),2.5229,2.0651,30,1.3600
+shelf,30,Historical mean,2.2074,1.8276,30,1.1899
+shelf,30,Random walk (no change),1.8551,1.6616,30,1.0000

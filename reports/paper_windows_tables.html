@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Windows vs TÜİK</title>
+<style>
+  :root { --ink:#1f2328; --muted:#5b636e; --line:#d8dde3; --head:#f3f5f8; --accent:#2f5d8a; --gap:#fff6e0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fff; color:var(--ink); font:15px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width:900px; margin:0 auto; padding:32px 16px 48px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0 0 20px; }
+  .answer { border-left:4px solid var(--accent); background:#f6f9fc; padding:12px 16px; margin:0 0 28px; }
+  section { margin:0 0 30px; }
+  h2 { font-size:16px; margin:0 0 8px; color:var(--accent); }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  th, td { border:1px solid var(--line); padding:7px 10px; text-align:left; }
+  th { background:var(--head); font-weight:600; }
+  .num { text-align:right; }
+  tr.gap td { background:var(--gap); }
+  tr.sep td { border-top:2px solid #9aa4af; }
+  td.num { white-space:nowrap; }
+  @media print { body { font-size:13px; } main { padding:0 8px; } th, td { padding:5px 8px; } section, table, tr { break-inside:avoid; } h2 { break-after:avoid; } }
+  .note { color:var(--muted); font-size:13px; margin:8px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Paper Windows vs TÜİK</h1>
+  <p class="sub">Monthly inflation, 1st of month → 1st of next month (%) · 20 imputation draws · run of 20 Nov 2026</p>
+
+  <div class="answer">
+    <strong>Uncertainty bands.</strong> Each missing day is filled 20 times with randomly resampled real price changes of
+    the same store on the same weekday, on top of TÜİK's monthly rate for that group. Every draw is scaled so that each store
+    still ends the gap at its measured level. The band is the 5th to 95th percentile of the result across the 20 draws (a 90% band).
+    It measures only the uncertainty from the filled days. Months with no filled days therefore have a band of zero width.
+  </div>
+
+  <section>
+    <h2>1. Paper windows: our index vs the paper and TÜİK</h2>
+    <table>
+      <tr><th>Month</th><th>Groups compared</th><th class="num">Weight</th><th class="num">Paper</th><th class="num">Our index</th><th class="num">90% band</th><th class="num">TÜİK, same groups</th><th class="num">TÜİK headline</th></tr>
+      <tr><td>Mar</td><td>01</td><td class="num">24.4%</td><td class="num">2.00</td><td class="num">1.30</td><td class="num">0.18 … 2.36</td><td class="num">1.80</td><td class="num">1.94</td></tr>
+      <tr><td>Apr</td><td>01, 03, 05</td><td class="num">40.3%</td><td class="num">1.16</td><td class="num">0.87</td><td class="num">0.73 … 0.98</td><td class="num">4.67</td><td class="num">4.18</td></tr>
+      <tr><td>May</td><td>01, 03, 05, 13</td><td class="num">44.8%</td><td class="num">0.62</td><td class="num">0.25</td><td class="num">−0.47 … 0.85</td><td class="num">2.13</td><td class="num">1.71</td></tr>
+    </table>
+    <p class="note">Groups are weighted by TÜİK 2026 basket weights, renormalised over the groups compared. Housing (04) is left out, as in the paper.
+      Groups with no web data in a month are left out because their filled values come from TÜİK.</p>
+  </section>
+
+  <section>
+    <h2>2. Paper windows by group</h2>
+    <table>
+      <tr><th>Month</th><th>Group</th><th class="num">Observed</th><th class="num">Imputed mean</th><th class="num">90% band</th><th class="num">TÜİK</th><th class="num">Paper</th></tr>
+      <tr><td>Mar</td><td>01 Food</td><td class="num">1.42</td><td class="num">1.30</td><td class="num">0.18 … 2.37</td><td class="num">1.80</td><td class="num">2.22</td></tr>
+      <tr class="sep"><td>Apr</td><td>01 Food</td><td class="num">0.10</td><td class="num">0.14</td><td class="num">0.01 … 0.27</td><td class="num">3.70</td><td class="num">1.84</td></tr>
+      <tr><td>Apr</td><td>03 Clothing</td><td class="num">2.22</td><td class="num">1.99</td><td class="num">1.48 … 2.65</td><td class="num">8.94</td><td class="num">−1.34</td></tr>
+      <tr><td>Apr</td><td>05 Furnishings</td><td class="num">2.09</td><td class="num">2.02</td><td class="num">1.66 … 2.35</td><td class="num">3.41</td><td class="num">1.95</td></tr>
+      <tr class="sep"><td>May</td><td>01 Food</td><td class="num">1.17</td><td class="num">1.24</td><td class="num">−0.13 … 2.27</td><td class="num">−0.48</td><td class="num">1.26</td></tr>
+      <tr><td>May</td><td>03 Clothing</td><td class="num">−3.40</td><td class="num">−3.25</td><td class="num">−3.59 … −2.94</td><td class="num">11.29</td><td class="num">−0.42</td></tr>
+      <tr><td>May</td><td>05 Furnishings</td><td class="num">−0.07</td><td class="num">0.12</td><td class="num">−0.15 … 0.66</td><td class="num">1.99</td><td class="num">0.42</td></tr>
+      <tr><td>May</td><td>13 Personal care</td><td class="num">1.73</td><td class="num">1.23</td><td class="num">−4.64 … 2.48</td><td class="num">0.51</td><td class="num">−0.69</td></tr>
+    </table>
+    <p class="note">Observed = index with gaps left unfilled. Imputed = mean of the 20 filled draws.</p>
+  </section>
+
+  <section>
+    <h2>3. Food (01), March to October</h2>
+    <table>
+      <tr><th>Month</th><th class="num">Observed</th><th class="num">Imputed mean</th><th class="num">90% band</th><th class="num">TÜİK</th></tr>
+      <tr><td>Mar</td><td class="num">1.42</td><td class="num">1.30</td><td class="num">0.18 … 2.37</td><td class="num">1.80</td></tr>
+      <tr><td>Apr</td><td class="num">0.10</td><td class="num">0.14</td><td class="num">0.01 … 0.27</td><td class="num">3.70</td></tr>
+      <tr><td>May</td><td class="num">1.17</td><td class="num">1.24</td><td class="num">−0.13 … 2.27</td><td class="num">−0.48</td></tr>
+      <tr class="gap"><td>Jun</td><td class="num">−0.92</td><td class="num">−0.78</td><td class="num">−2.48 … 0.53</td><td class="num">0.17</td></tr>
+      <tr class="gap"><td>Jul</td><td class="num">4.74</td><td class="num">0.40</td><td class="num">−1.42 … 2.26</td><td class="num">1.61</td></tr>
+      <tr class="gap"><td>Aug</td><td class="num">0.51</td><td class="num">0.60</td><td class="num">−0.46 … 1.88</td><td class="num">0.22</td></tr>
+      <tr><td>Sep</td><td class="num">1.97</td><td class="num">1.98</td><td class="num">1.89 … 2.08</td><td class="num">−0.20</td></tr>
+      <tr><td>Oct</td><td class="num">1.94</td><td class="num">1.92</td><td class="num">1.85 … 1.98</td><td class="num">3.50</td></tr>
+    </table>
+    <p class="note">Shaded rows: months touched by the June–August scraping gap. In July only one store (Gurmar) was scraped, and it alone drives the observed +4.74%.</p>
+  </section>
+
+  <section>
+    <h2>4. What the band includes</h2>
+    <table>
+      <tr><th>Source of uncertainty</th><th>Included?</th></tr>
+      <tr><td>Day-to-day path on filled days</td><td>Yes (20 draws)</td></tr>
+      <tr><td>Store weekday pricing pattern</td><td>Yes (same-weekday resampling)</td></tr>
+      <tr><td>Each store's total change across the gap</td><td>No: fixed to the measured value</td></tr>
+      <tr><td>Monthly shape inside the gap</td><td>No: follows TÜİK monthly rates</td></tr>
+      <tr><td>Sampling error of observed prices</td><td>No</td></tr>
+    </table>
+  </section>
+</main>
+</body>
+</html>

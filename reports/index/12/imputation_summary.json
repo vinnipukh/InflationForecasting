@@ -1,0 +1,34 @@
+{
+  "division": "12",
+  "folder": "12_Insurance",
+  "draws": 20,
+  "seed": 20261120,
+  "first_day": "2026-10-19",
+  "last_day": "2026-11-20",
+  "fill_from": "2026-03-01",
+  "days": 265,
+  "days_lt3_stores_observed": 234,
+  "days_lt3_stores_after_imputation": 0,
+  "days_aggregate_fill": 233,
+  "days_with_backcast": 265,
+  "audit_stores_daily": 9,
+  "audit_stores_in_index": 8,
+  "audit_stores_not_in_index": [
+    "MoneyTransferFees/DenizBank"
+  ],
+  "stores_in_index_not_in_audit": [
+    "AnnualCreditCardFees/Akbank",
+    "AnnualCreditCardFees/GarantiBBVA",
+    "HealthInsurance/Akbank",
+    "HomeInsurance/Akbank",
+    "MoneyTransferFees/Akbank",
+    "MoneyTransferFees/GarantiBBVA",
+    "MoneyTransferFees/IsBank",
+    "OtherBankingFees/GarantiBBVA"
+  ],
+  "mean_imputed_weight_share": 0.9382214012402691,
+  "mean_backcast_weight_share": 0.9258714870035625,
+  "confidence": "low",
+  "cum_change_pct_obs": 0.3763849999999991,
+  "cum_change_pct_imputed_mean": 11.562378863249066
+}

@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/.venv/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'ASKI'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/impute.py", line 287, in <module>
+    main()
+    ~~~~^^
+  File "/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/impute.py", line 276, in main
+    s = impute(code, m)
+  File "/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/src/forecasting/impute.py", line 214, in impute
+    new = ext.notna() & sr[store].isna()
+                        ~~^^^^^^^
+  File "/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/.venv/lib/python3.13/site-packages/pandas/core/frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/Users/onurkaandemirtas/Desktop/Projects/InflationForecasting/.venv/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'ASKI'
+{"division": "01", "folder": "01_Food", "draws": 20, "seed": 20261120, "first_day": "2026-02-20", "last_day": "2026-11-20", "fill_from": "2026-03-01", "days": 274, "days_lt3_stores_observed": 70, "days_lt3_stores_after_imputation": 0, "days_aggregate_fill": 0, "days_with_backcast": 241, "audit_stores_daily": 22, "audit_stores_in_index": 22, "audit_stores_not_in_index": [], "stores_in_index_not_in_audit": ["Onur", "SozSanal"], "mean_imputed_weight_share": 0.5206311526942695, "mean_backcast_weight_share": 0.08495257354141326, "confidence": "normal", "cum_change_pct_obs": 9.749594000000002, "cum_change_pct_imputed_mean": 5.052019580320959}
+{"division": "02", "folder": "02_Alcohol_Tobacco", "draws": 20, "seed": 20261120, "first_day": "2026-10-15", "last_day": "2026-11-20", "fill_from": "2026-03-01", "days": 265, "days_lt3_stores_observed": 230, "days_lt3_stores_after_imputation": 0, "days_aggregate_fill": 229, "days_with_backcast": 246, "audit_stores_daily": 16, "audit_stores_in_index": 16, "audit_stores_not_in_index": [], "stores_in_index_not_in_audit": [], "mean_imputed_weight_share": 0.8850157232704403, "mean_backcast_weight_share": 0.8724056603773584, "confidence": "low", "cum_change_pct_obs": 0.5202529999999967, "cum_change_pct_imputed_mean": 20.196041621040877}
+{"division": "03", "folder": "03_Clothing", "draws": 20, "seed": 20261120, "first_day": "2026-03-04", "last_day": "2026-11-20", "fill_from": "2026-03-01", "days": 265, "days_lt3_stores_observed": 75, "days_lt3_stores_after_imputation": 0, "days_aggregate_fill": 4, "days_with_backcast": 243, "audit_stores_daily": 23, "audit_stores_in_index": 23, "audit_stores_not_in_index": [], "stores_in_index_not_in_audit": [], "mean_imputed_weight_share": 0.4253627957887345, "mean_backcast_weight_share": 0.06338849139478991, "confidence": "low", "cum_change_pct_obs": -38.718573, "cum_change_pct_imputed_mean": -26.779050825188975}

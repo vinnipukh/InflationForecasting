@@ -9,3 +9,8 @@ archive/
 .claude/
 skills-lock.json
 reports/target_days/*.csv
+reports/forecasting/*.pkl
+reports/forecasting/*.csv
+reports/store_weighted/*.csv
+.DS_Store
+reports/index/**/*.pkl
