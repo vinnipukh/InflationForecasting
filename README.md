@@ -22,6 +22,11 @@ ARIMA, VARIMA and GARCH on a daily food (COICOP 01) price index built from 24 ch
 - No robust cross-store lead–lag (VAR) and no volatility clustering (GARCH).
 - ARIMA beats a random walk at 30 days, but not the historical mean.
 
+## Monthly inflation, March–December 2026
+
+Monthly average, 1st-to-1st and chained daily inflation from the daily index, next to the team's engine.
+**Report:** [docs/daily_index.md](docs/daily_index.md)
+
 ## Layout
 
 ```
@@ -29,6 +34,7 @@ src/target_days/   change counting and day rules (calendar.py), data loader (sto
                    rule comparison (evaluate.py), long-horizon test (long_horizon.py)
 src/forecasting/   daily food index (build_index.py), models (models.py), pipeline (run.py)
 src/store_weighted/ store-weighted two-stage Jevons used by the food index, plus its weights CSVs
+src/daily_index/   monthly inflation for every month with two engines, plus the checks
 src/upstream.py    where the upstream InflationResearchStudy checkout lives
 docs/analysis.md   price-change days report
 docs/forecasting.md food inflation forecasting report; docs/store_weighted/ prototype notes
@@ -44,6 +50,7 @@ uv run python -m src.target_days.evaluate
 uv run python -m src.target_days.long_horizon
 uv run python -m src.forecasting.run --rebuild  # food index + ARIMA/VARIMA/GARCH → reports/forecasting/
 uv run python -m src.store_weighted.prototype_store_weighted   # → reports/store_weighted/
+uv run python -m src.daily_index.daily_index_inflation         # → reports/daily_index/
 ```
 
 Upstream code and data: clone the upstream repo to `data/raw/_upstream/` (or symlink a local checkout there, e.g.
