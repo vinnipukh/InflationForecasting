@@ -13,7 +13,7 @@
 
 The m/m change is defined as TÜİK defines it: the **December average price level against the November average**. On the ASYU paper's 1st-to-1st convention (1 Dec → 1 Jan), the headline forecast is +1.39 % (95 % band −0.08 … 2.91).
 
-**Why October and November.** These are the best-covered months after the 2026 scraping gap. Eight divisions (80 % of the basket) have data on every day of both. Five start later (first return: 06 on 14 Oct, 02 on 16 Oct, 10 and 11 on 18 Oct, 12 on 21 Oct); November is complete for all 13. The model is fitted **only** on the daily returns from 2 Oct to 1 Dec: 61 days for the eight divisions, 42–49 for the other five. December data is never used for fitting.
+**Why October and November.** These are the best-covered months after the 2026 scraping gap. Eight divisions (80 % of the basket) were scraped throughout both, on 25–31 days in October. Five have no usable daily data before mid-October (first return: 06 on 14 Oct, 02 on 16 Oct, 10 and 11 on 18 Oct, 12 on 21 Oct). In November every division was scraped on at least 29 of 30 days. Short gaps are interpolated. The model is fitted **only** on the daily returns from 2 Oct to 1 Dec: 61 days for the eight divisions, 42–49 for the other five. December data is never used for fitting.
 
 **How reliable are October and November, measured against TÜİK?**
 
@@ -22,7 +22,7 @@ The m/m change is defined as TÜİK defines it: the **December average price lev
 | October | **3.21 %** | **3.29 %** | 2.58 % |
 | November | **1.23 %** | **1.32 %** | 1.11 % |
 
-Over the 8 divisions with complete data (80 % of the basket; 02, 06, 10, 11 and 12 are left out), scraped inflation is within 0.1 pp of TÜİK in both months. *(Corrected 24 Dec 2026. Earlier versions gave 2.57 % / 1.12 %: `wavg` counted divisions 02, 10 and 12 as 0 %. Then 2.73 % / 1.18 %: `avg_mom` still treated the days before the first data of 06 and 11 as unchanged prices. The same fix in the rehearsal moved it from 1.60 % to 1.61 %. The December forecast is not affected.)* Some of November's match comes from errors that cancel out: clothing reads too high (+6.0 % vs 0.83) and rent too low (housing −0.3 % vs 1.39, see §5). The divisions are noisier than the headline.
+Over the 8 divisions with usable data (80 % of the basket; 02, 06, 10, 11 and 12 are left out), scraped inflation is within 0.1 pp of TÜİK in both months. **October rests on a thin September:** 07 and 09 were scraped on 10 of 30 days, 13 on 11 and 05 on 18; 09 is one store, and the September stores of 04 hold 10 % of its store weight. **All 13 divisions, 1 Nov → 1 Dec: 1.03 %** (TÜİK November, monthly averages: 1.11 %; 0.88 % with stores chosen month by month). Large differences cancel out there: 01 0.32 vs 2.24, 03 −1.49 vs 0.83, 06 2.51 vs 0.08, 11 2.75 vs 0.43, 13 4.79 vs 1.86. *(Corrected 24 Dec 2026. Earlier versions gave 2.57 % / 1.12 %: `wavg` counted divisions 02, 10 and 12 as 0 %. Then 2.73 % / 1.18 %: `avg_mom` still treated the days before the first data of 06 and 11 as unchanged prices. The same fix in the rehearsal moved it from 1.60 % to 1.61 %. The December forecast is not affected.)* Some of November's match comes from errors that cancel out: clothing reads too high (+6.0 % vs 0.83) and rent too low (housing −0.3 % vs 1.39, see §5). The divisions are noisier than the headline.
 
 ---
 
@@ -30,7 +30,7 @@ Over the 8 divisions with complete data (80 % of the basket; 02, 06, 10, 11 and 
 
 **Stores.** Each division uses the stores in the upstream **daily audit** (`InflationItems/Logs/Audit/daily_audit_history.csv`: a successful file in the last 14 days).
 
-The audit has one blind spot. It looks for files directly in a store's top folder, so it reports **Hepsiemlak (rent) as MISSING**, even though rent arrives daily in 73 city subfolders (`Hepsiemlak/<city>/`). Rent is 59 % of housing. The forecast therefore also counts a city subfolder of an audited store as collected daily if it has data in the last 14 days (`audit_folder_stores`). This adds only the Hepsiemlak cities; 38 of them pass the coverage rule.
+The audit has one blind spot. It looks for files directly in a store's top folder, so it reports **Hepsiemlak (rent) as MISSING**, even though rent arrives in more than 70 city subfolders (`Hepsiemlak/<city>/`). Rent is 59 % of housing. The forecast therefore also counts a city subfolder of an audited store as collected daily if it has data in the last 14 days (`audit_folder_stores`). This adds only the Hepsiemlak cities; 38 of them pass the coverage rule.
 
 A store must also have returns on at least 50 % of the training days; gaps of 45 days or less are interpolated, as in `build_index`. The stores' branch-count weights are **held fixed** over the whole window, so a store that disappears cannot create a level break.
 

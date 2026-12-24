@@ -4,9 +4,9 @@
 
 ## What I did
 
-I used only October and November 2026 to forecast December 2026 inflation, because these months have the best coverage. Eight of the 13 CPI groups (80 % of the basket) have prices for every day of both months. The other five (alcohol & tobacco, health, education, restaurants & hotels, insurance) started in mid-October or later. **November is the first month with every day for all 13 groups.**
+I used only October and November 2026 to forecast December 2026 inflation, because these months have the best coverage. Eight of the 13 CPI groups (80 % of the basket) were scraped throughout both months, on 25–31 of October's 31 days. The other five (alcohol & tobacco, health, education, restaurants & hotels, insurance) had no usable daily data before mid-October. **November is the first full month for all 13 groups**, each scraped on at least 29 of its 30 days. Short gaps are filled by interpolation.
 
-- **Data.** Daily price indices for the 13 COICOP groups, built from the stores tracked by our daily scraping audit. The sources include supermarkets, clothing chains, rent listings in 73 cities, energy and transport tariffs, and service prices.
+- **Data.** Daily price indices for the 13 COICOP groups, built from the stores tracked by our daily scraping audit. The sources include supermarkets, clothing chains, rent listings (38 cities with enough data), energy and transport tariffs, and service prices.
 - **Model.** For each group I fitted an ARIMA model to the daily price changes of October and November (61 days for eight groups, 42–49 for the five that started later) and chose the model by BIC. I tested the residuals for leftover autocorrelation (Ljung–Box) and for volatility clustering (ARCH-LM). For food I also fitted a VAR / VARMA model across the largest supermarket chains.
 - **Headline.** I simulated 2,000 possible paths for December for each group and combined the groups with **TÜİK's 2026 basket weights**.
 - **Definition.** I define monthly inflation the way TÜİK does: the **average price level of December against the average of November**.
@@ -20,7 +20,11 @@ I compared our scraped inflation with TÜİK's official figures for the same mon
 | October 2026 | **3.21 %** | **3.29 %** | 2.58 % |
 | November 2026 | **1.23 %** | **1.32 %** | 1.11 % |
 
-A monthly figure needs prices for that month and the month before, so it exists for only eight groups. For these groups together, our data is within 0.1 percentage points of TÜİK in both months. TÜİK's all-groups figures are lower mainly because the five missing groups changed little (0.2–0.6 % in October). Individual groups are noisier. Clothing reads too high in November (+6.0 % vs 0.83 %) and rent too low (housing −0.3 % vs 1.39 %), and part of the November match comes from these two errors cancelling out.
+A monthly average needs prices for that month and the month before, so it exists for only eight groups. For these groups together, our data is within 0.1 percentage points of TÜİK in both months. TÜİK's all-groups figures are lower mainly because the five missing groups changed little (0.2–0.6 % in October). Individual groups are noisier. Clothing reads too high in November (+6.0 % vs 0.83 %) and rent too low (housing −0.3 % vs 1.39 %), and part of the November match comes from these two errors cancelling out.
+
+**November for all 13 groups.** From 1 November to 1 December, prices rose by **1.03 %** across all 13 groups. TÜİK's November figure is 1.11 %, but it compares monthly averages, so the two are not exactly the same measure. The closeness also hides large differences that cancel out: food reads too low (0.3 % vs 2.2 %), and health (2.5 % vs 0.1 %) and restaurants & hotels (2.7 % vs 0.4 %) too high. With stores chosen month by month, the result is 0.88 %.
+
+**October is the weaker month.** It is compared with September, when fewer stores were scraped. Transport and recreation have data on only 10 of September's 30 days, and recreation comes from a single store.
 
 *Corrections, 24 December 2026: earlier versions gave 2.57 % and 1.12 %, then 2.73 % and 1.18 %. They counted groups or days without data as "no price change". They also said that all 13 groups were scraped every day in October. The December forecast is not affected.*
 
@@ -67,7 +71,7 @@ Checking the data store by store showed several scraping errors. They would have
 - **Tarım Kredi Kooperatif (food).** On 4 November the scraper was replaced. The new files contain only 11–200 products instead of about 2,700, so the store seemed to cut prices by 18 % in November. I removed it.
 - **Watsons (personal care).** Since 14 October the same file has been saved again every day. The prices are frozen, and an earlier change of product list showed a false +38 % jump. I removed it.
 - **Four clothing chains.** In October their files matched only a few hundred products, so their November changes were not reliable. I removed them.
-- **Rent.** Our daily audit marked the rent source as missing, although rent is collected every day in 73 city folders. I added it back. Rent is 59 % of the housing group.
+- **Rent.** Our daily audit marked the rent source as missing, although rent is collected in more than 70 city folders. I added it back, using the 38 cities with enough data. Rent is 59 % of the housing group.
 
 The rule I used removes a store only if the number of products that can be followed collapses **and** its price moves by more than 10 % in the same month. Real price changes with a stable product list are kept, for example the LPG tariff increase and the start of the clothing season.
 
